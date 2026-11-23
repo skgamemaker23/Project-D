@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4ab7ef0d16c6acd478aa0ea5a8b6c11a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Core/Data/ItemDatabase.asset
+  uploadId: 1026940

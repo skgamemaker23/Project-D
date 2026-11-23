@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b6b78249d011e6f4b89cca013eb03a5e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Inventory/Data/RecurseType/MetalType.asset
+  uploadId: 1026940

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1bf1f61f0b4598844bf7ac222f7eb9e7
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Inventory/Data/RecurseType/WoodType.asset
+  uploadId: 1026940

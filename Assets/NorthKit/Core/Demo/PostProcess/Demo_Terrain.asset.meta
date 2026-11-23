@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: eace446e3c66e14459b619db1c32ad71
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 15600000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Core/Demo/PostProcess/Demo_Terrain.asset
+  uploadId: 1026940

@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 064d9a9e81e24eb47ac87b1c159fd147
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Core/Demo/Scripts/CameraModeSwitcher.cs
+  uploadId: 1026940

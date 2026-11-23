@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 17fb4ef53d80a054aaee36075440aee3
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Core/Scripts/Harvestable.cs
+  uploadId: 1026940

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3513782c149a3dc4882f74d7a8f34e92
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Core/Prefabs/ResoursesHarvestable/StoneMPart.prefab
+  uploadId: 1026940

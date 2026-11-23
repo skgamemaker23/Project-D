@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 2ecb1afab70cc06488cb7526390adbf0
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Inventory/Art/Shaders/S_InteractiveFoliage.shader
+  uploadId: 1026940

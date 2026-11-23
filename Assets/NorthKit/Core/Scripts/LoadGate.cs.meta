@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: bf1576dc877f23d40a2ea9a0c7b53fb8
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Core/Scripts/LoadGate.cs
+  uploadId: 1026940

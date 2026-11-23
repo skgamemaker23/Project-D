@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: d2c63d26522e8d04d8168094b6113ac6
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Inventory/Scripts/EquipmentManager.cs
+  uploadId: 1026940

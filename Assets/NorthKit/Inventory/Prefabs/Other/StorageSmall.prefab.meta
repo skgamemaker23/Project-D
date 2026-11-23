@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d84167226cbfb1542b0222751fe5609c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Inventory/Prefabs/Other/StorageSmall.prefab
+  uploadId: 1026940

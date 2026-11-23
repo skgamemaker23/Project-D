@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9cbf3acea2ec64048a37d98304ee5d41, type: 3}
+  m_Name: AnimalsType
+  m_EditorClassIdentifier: BuilderSystem.Core::BuilderSystem.ResourceType
+  displayName: Animals
+  icon: {fileID: 0}
+  color: {r: 1, g: 1, b: 1, a: 1}
+  destroyEffect: {fileID: 6130631590115434257, guid: 0c7d3a1fe5b063741af12e887493a2bb, type: 3}
+  placeEffect: {fileID: 0}
+  effectLifetime: 3
+  placeSound: {fileID: 0}
+  hitSound: {fileID: 0}
+  destroySound: {fileID: 0}
+  soundVolume: 1
+  pitchVariation: 0.1
+  shakeDuration: 0.2
+  shakeStrength: 2
+  shakeX: 1
+  shakeY: 0
+  shakeZ: 0
+  agingLifetimeGameSeconds: 0
+  maxAging: 1

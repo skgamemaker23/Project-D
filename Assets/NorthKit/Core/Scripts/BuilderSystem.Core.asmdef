@@ -1,0 +1,1 @@
+{ "name": "BuilderSystem.Core", "references": [ "Unity.InputSystem", "UnityEngine.UI" ], "autoReferenced": true }

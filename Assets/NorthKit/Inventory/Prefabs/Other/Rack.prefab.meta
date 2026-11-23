@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f1687a104b7ebb5459e63303fd330421
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Inventory/Prefabs/Other/Rack.prefab
+  uploadId: 1026940

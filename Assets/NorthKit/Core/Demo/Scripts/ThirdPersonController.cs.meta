@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 2345ad19e34c89748aa710ed420863ed
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Core/Demo/Scripts/ThirdPersonController.cs
+  uploadId: 1026940

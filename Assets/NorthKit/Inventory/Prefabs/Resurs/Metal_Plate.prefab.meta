@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 45ac19b64a90fa143886f676b6b264c9
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Inventory/Prefabs/Resurs/Metal_Plate.prefab
+  uploadId: 1026940

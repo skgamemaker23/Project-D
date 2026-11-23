@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ba83658fee03954b9793cc53e877a8e, type: 3}
+  m_Name: Resin
+  m_EditorClassIdentifier: BuilderSystem.Core::BuilderSystem.ItemData
+  id: resin
+  itemName: Resin
+  nameTranslations:
+    translations:
+    - languageId: en
+      text: Resin
+    - languageId: es
+      text: Resina
+    - languageId: ru
+      text: "\u0421\u043C\u043E\u043B\u0430"
+    - languageId: de
+      text: Harz
+    - languageId: zh-Hans
+      text: "\u6811\u8102"
+  description: 
+  descriptionTranslations:
+    translations: []
+  icon: {fileID: 54461954, guid: d1ea8272a9128394eb8857b246ceccad, type: 3}
+  type: 0
+  weightPerUnit: 0.3
+  maxStackSize: 20
+  handPlacement: 0
+  equipSlotTag: 
+  dropPrefab: {fileID: 4510683567719773516, guid: 55728bfbfb73a0d4c8663739752ef944, type: 3}
+  isHammer: 0
+  handPrefab: {fileID: 0}
+  canHarvest: []
+  harvestDamage: 25
+  harvestRange: 2.5
+  hitDelay: 0

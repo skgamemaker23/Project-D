@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6f930c538c5f88d45a1c0d75eb1e71b8
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Core/Art/Materials/M_Dust.mat
+  uploadId: 1026940

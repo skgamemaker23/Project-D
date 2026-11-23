@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ba83658fee03954b9793cc53e877a8e, type: 3}
+  m_Name: Metal_Plate
+  m_EditorClassIdentifier: Assembly-CSharp::DungeonGenerator.Demo.ItemData
+  id: iron_plate
+  itemName: Iron Plate
+  nameTranslations:
+    translations:
+    - languageId: en
+      text: Iron Plate
+    - languageId: es
+      text: Placa de hierro
+    - languageId: ru
+      text: "\u0416\u0435\u043B\u0435\u0437\u043D\u0430\u044F \u043F\u043B\u0438\u0442\u0430"
+    - languageId: de
+      text: Eisenplatten
+    - languageId: zh-Hans
+      text: "\u94C1\u677F"
+  description: 
+  descriptionTranslations:
+    translations: []
+  icon: {fileID: 1245328733, guid: d1ea8272a9128394eb8857b246ceccad, type: 3}
+  type: 0
+  weightPerUnit: 1
+  maxStackSize: 20
+  handPlacement: 0
+  equipSlotTag: 
+  dropPrefab: {fileID: 5673118107867301213, guid: 45ac19b64a90fa143886f676b6b264c9, type: 3}
+  isHammer: 0
+  handPrefab: {fileID: 0}
+  canHarvest: []
+  harvestDamage: 25
+  harvestRange: 2.5
+  hitDelay: 0

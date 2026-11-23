@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0cbbec5685c60e44ab33bad2e3cb1634
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Inventory/Prefabs/Other/Kettle.prefab
+  uploadId: 1026940

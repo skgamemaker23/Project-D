@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ba83658fee03954b9793cc53e877a8e, type: 3}
+  m_Name: Cranberry
+  m_EditorClassIdentifier: BuilderSystem.Core::BuilderSystem.ItemData
+  id: cranberry
+  itemName: Cranberry
+  nameTranslations:
+    translations:
+    - languageId: en
+      text: Cranberry
+    - languageId: es
+      text: "Ar\xE1ndano rojo"
+    - languageId: ru
+      text: "\u041A\u043B\u044E\u043A\u0432\u0430"
+    - languageId: de
+      text: Cranberry
+    - languageId: zh-Hans
+      text: "\u7EA2\u8393"
+  description: 
+  descriptionTranslations:
+    translations: []
+  icon: {fileID: 778463186, guid: d1ea8272a9128394eb8857b246ceccad, type: 3}
+  type: 0
+  weightPerUnit: 0.02
+  maxStackSize: 50
+  handPlacement: 0
+  equipSlotTag: 
+  dropPrefab: {fileID: 2666390982918424241, guid: 6f3bd30c8534cf8499355066b1cccfa7, type: 3}
+  isHammer: 0
+  handPrefab: {fileID: 0}
+  canHarvest: []
+  harvestDamage: 25
+  harvestRange: 2.5
+  hitDelay: 0

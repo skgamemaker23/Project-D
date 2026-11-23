@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 2a3270aa5d186d540aedb7b87c35dbd2
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Inventory/Art/Shaders/UESWaterURP.shader
+  uploadId: 1026940

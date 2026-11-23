@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: e16c535412f54b249b11b5563bddd796
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Inventory/Scripts/UIWindowManager.cs
+  uploadId: 1026940

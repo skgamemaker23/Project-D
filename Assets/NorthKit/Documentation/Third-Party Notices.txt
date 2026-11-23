@@ -1,0 +1,27 @@
+THIRD-PARTY NOTICES
+
+This package includes third-party components listed below.
+
+
+1. Animated Men — character model, textures and animations
+   Author: Quaternius
+   Source: https://quaternius.com/packs/animatedmen.html
+   License: CC0 1.0 Universal (Public Domain Dedication)
+   https://creativecommons.org/publicdomain/zero/1.0/
+
+
+2. Impact Sounds — sound effects
+   Author: Kenney
+   Source: https://kenney.nl/assets/impact-sounds
+   License: CC0 1.0 Universal (Public Domain Dedication)
+   https://creativecommons.org/publicdomain/zero/1.0/
+
+
+3. Ambient sound effects
+   Source: https://freesound.org
+   License: CC0 1.0 Universal (Public Domain Dedication)
+   https://creativecommons.org/publicdomain/zero/1.0/
+
+
+All other assets in this package — models, textures, icons, VFX,
+UI, scripts and documentation — are original work by the author.

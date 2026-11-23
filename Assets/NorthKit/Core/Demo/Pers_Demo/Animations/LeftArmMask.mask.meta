@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ca8f80bc50652564eafeff1aaa7d7d1c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 31900000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Core/Demo/Pers_Demo/Animations/LeftArmMask.mask
+  uploadId: 1026940

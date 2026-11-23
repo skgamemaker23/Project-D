@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 63c6304e73a765848af3646eb61b58a1
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Core/Skins/Amber.asset
+  uploadId: 1026940

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 5466ef743c6c5c14c96159d8baa09ef2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Core/Demo/Pers_Demo/Pers.prefab
+  uploadId: 1026940

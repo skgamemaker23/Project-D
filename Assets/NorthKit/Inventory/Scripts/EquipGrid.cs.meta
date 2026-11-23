@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 719d40d0160f2c947afddbc63f935f20
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Inventory/Scripts/EquipGrid.cs
+  uploadId: 1026940

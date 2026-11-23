@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 13de5d096f2e25741ae27c6a0ab0287e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Core/Demo/PostProcess/Sun_Flare.asset
+  uploadId: 1026940

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 2fefaa5898f3c8545aa29216de417971
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Core/Prefabs/ResoursesHarvestable/StoneSmall.prefab
+  uploadId: 1026940

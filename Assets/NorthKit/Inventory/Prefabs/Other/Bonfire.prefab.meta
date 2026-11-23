@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d88e70ba2d7210f418977cd46cf1ac58
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Inventory/Prefabs/Other/Bonfire.prefab
+  uploadId: 1026940

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a29c7806f84397643af7e85a3aacddd8
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Core/Scripts/Editor/BuilderSystem.Core.Editor.asmdef
+  uploadId: 1026940

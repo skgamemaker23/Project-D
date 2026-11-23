@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 30127fea38c6742488c02e3dea0d59f6
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Core/Scripts/BuildModeState.cs
+  uploadId: 1026940

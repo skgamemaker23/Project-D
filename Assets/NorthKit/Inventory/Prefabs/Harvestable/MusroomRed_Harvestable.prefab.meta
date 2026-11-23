@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f03b22b7b2dc5044ba236dab88f3306f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Inventory/Prefabs/Harvestable/MusroomRed_Harvestable.prefab
+  uploadId: 1026940

@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: ab34eca4d60c4417aa657585708e579c
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 170119
+  packageName: Quantum Dialogue
+  packageVersion: 1.0
+  assetPath: Assets/Quantum Tek/Quantum Dialogue/Scripts/QD_Speaker.cs
+  uploadId: 371846

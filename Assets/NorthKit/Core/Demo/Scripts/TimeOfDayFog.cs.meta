@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: c621d6cb125a8db4d89737a191d8f22e
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Core/Demo/Scripts/TimeOfDayFog.cs
+  uploadId: 1026940

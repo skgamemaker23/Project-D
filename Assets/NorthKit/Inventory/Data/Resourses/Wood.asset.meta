@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: fab2e507f03ebef408ffcd67c3334552
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Inventory/Data/Resourses/Wood.asset
+  uploadId: 1026940

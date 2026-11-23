@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 306d44b5fe1f79e4a94b9174e5ad9d5f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Core/Resources/Localization/LocStrings_core_ru.asset
+  uploadId: 1026940

@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 135a0c123b2d5274486ae75bd1d05abb
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Core/Demo/Scripts/PickupToastFeed.cs
+  uploadId: 1026940

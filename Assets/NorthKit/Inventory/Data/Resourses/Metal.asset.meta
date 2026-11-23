@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 40142269559d41540a37c5db6ec8778e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Inventory/Data/Resourses/Metal.asset
+  uploadId: 1026940

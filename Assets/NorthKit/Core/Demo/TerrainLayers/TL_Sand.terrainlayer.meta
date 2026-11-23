@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 31e533aa30051a0428f885eda1c55400
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 8574412962073106934
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Core/Demo/TerrainLayers/TL_Sand.terrainlayer
+  uploadId: 1026940

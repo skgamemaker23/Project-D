@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 17221b0de4855a942a774251e4d386c0
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Core/Scripts/LocalizedText.cs
+  uploadId: 1026940

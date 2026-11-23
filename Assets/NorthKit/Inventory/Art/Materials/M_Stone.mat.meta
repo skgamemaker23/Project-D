@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: bd2f6f97174654b4398cec13d37bad5a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Inventory/Art/Materials/M_Stone.mat
+  uploadId: 1026940

@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: fb90547b6d27af5499d7ca94347906dc
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Inventory/Scripts/HotbarHUD.cs
+  uploadId: 1026940

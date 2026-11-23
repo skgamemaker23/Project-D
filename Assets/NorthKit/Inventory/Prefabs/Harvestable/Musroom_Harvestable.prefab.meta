@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b31c66c5de728d64eae556b7c6c1cf5e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Inventory/Prefabs/Harvestable/Musroom_Harvestable.prefab
+  uploadId: 1026940

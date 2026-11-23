@@ -1,0 +1,11 @@
+{
+  "name": "BuilderSystem.Demo",
+  "references": [
+    "BuilderSystem.Core",
+    "BuilderSystem.Inventory",
+    "Unity.InputSystem",
+    "Unity.RenderPipelines.Core.Runtime",
+    "UnityEngine.UI"
+  ],
+  "autoReferenced": true
+}

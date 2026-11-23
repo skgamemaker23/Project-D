@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: de7acc8540494944ca3b8bccf88a0bcb
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Core/Scripts/ICameraModeListener.cs
+  uploadId: 1026940

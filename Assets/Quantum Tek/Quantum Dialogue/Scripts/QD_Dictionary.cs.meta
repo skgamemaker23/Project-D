@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: a3a52d943d1b248c386d7fcf917b1940
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 170119
+  packageName: Quantum Dialogue
+  packageVersion: 1.0
+  assetPath: Assets/Quantum Tek/Quantum Dialogue/Scripts/QD_Dictionary.cs
+  uploadId: 371846

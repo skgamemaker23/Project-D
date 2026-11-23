@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6272135e00d81e546906d2a224696047
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 8574412962073106934
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Core/Demo/TerrainLayers/TL_WetDirt.terrainlayer
+  uploadId: 1026940

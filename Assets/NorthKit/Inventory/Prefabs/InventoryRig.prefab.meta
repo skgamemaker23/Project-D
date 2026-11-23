@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1c18f345a32759b4cb43bcd6ca71494e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Inventory/Prefabs/InventoryRig.prefab
+  uploadId: 1026940

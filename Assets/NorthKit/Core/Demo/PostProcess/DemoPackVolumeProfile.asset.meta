@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 11b009d1373675b42a3e8b56c5203a80
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Core/Demo/PostProcess/DemoPackVolumeProfile.asset
+  uploadId: 1026940

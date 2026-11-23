@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 256cbcfc88e35f14aad9d3448a88cc86
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Inventory/Scripts/EquipSlot.cs
+  uploadId: 1026940

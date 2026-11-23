@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: a7be886aaf4c1494aa9bdc24c9111f69
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Core/Scripts/CameraModeProvider.cs
+  uploadId: 1026940

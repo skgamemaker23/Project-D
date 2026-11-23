@@ -1,0 +1,1 @@
+{ "name": "BuilderSystem.Inventory", "references": [ "BuilderSystem.Core", "Unity.InputSystem", "UnityEngine.UI" ], "autoReferenced": true }

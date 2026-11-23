@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 8c964ff4858de614e9b314a67d018700
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Documentation/Third-Party Notices.txt
+  uploadId: 1026940

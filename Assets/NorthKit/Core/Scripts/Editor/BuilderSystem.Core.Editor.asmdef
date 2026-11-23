@@ -1,0 +1,18 @@
+{
+  "name": "BuilderSystem.Core.Editor",
+  "rootNamespace": "",
+  "references": [
+    "BuilderSystem.Core"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

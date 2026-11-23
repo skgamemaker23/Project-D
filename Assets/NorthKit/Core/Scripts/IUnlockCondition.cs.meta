@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 4df8755f29c3e0747bc4aeb925e167ee
+AssetOrigin:
+  serializedVersion: 1
+  productId: 400710
+  packageName: 'NorthKit: Inventory System'
+  packageVersion: 1.0
+  assetPath: Assets/NorthKit/Core/Scripts/IUnlockCondition.cs
+  uploadId: 1026940
