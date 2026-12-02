@@ -4,7 +4,7 @@ using UnityEngine.UIElements;
 public class creditscroll : MonoBehaviour
 {
     public GameObject crediits;
-    public float speed = 70f; // adjust for speed
+    public float speed = 100f; // adjust for speed
     private float positionY;
 
 

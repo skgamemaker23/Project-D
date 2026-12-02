@@ -1,3 +1,5 @@
+using EasyTransition;
+using Unity.Mathematics;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -10,11 +12,11 @@ public class mainmenu : MonoBehaviour
 
     public GameObject credits;
 
+    
 
-
-    public void Play()
+    public void Play(string _sceneName)
     {
-        SceneManager.LoadScene(1);
+        SceneManager.LoadScene(_sceneName);
     }
     public void HowToPlay()
     {

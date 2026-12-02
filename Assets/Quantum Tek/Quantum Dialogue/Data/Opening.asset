@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5fc788fe28a1947c5906bf24c0472406, type: 3}
+  m_Name: Opening
+  m_EditorClassIdentifier: Assembly-CSharp::QuantumTek.QuantumDialogue.QD_Dialogue
+  Conversations:
+  - ID: 0
+    Name: Opener
+    FirstMessage: 1
+  Speakers:
+  - ID: 2
+    Name: Librarian
+    Icon: {fileID: 0}
+  Messages:
+  - ID: 1
+    Speaker: 2
+    SpeakerName: Librarian
+    PreviousMessage: -1
+    NextMessage: 3
+    MessageText: Another day at our humble little library...
+    Clip: {fileID: 0}
+  - ID: 3
+    Speaker: 2
+    SpeakerName: Librarian
+    PreviousMessage: 1
+    NextMessage: -1
+    MessageText: I'm so bored...I guess I should start seeing if there's anything that needs cleaned...
+    Clip: {fileID: 0}
+  Choices: []
