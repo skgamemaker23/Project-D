@@ -1,9 +1,0 @@
-fileFormatVersion: 2
-guid: 6435b011908f45648856f9718ba0fe8d
-AssetOrigin:
-  serializedVersion: 1
-  productId: 400710
-  packageName: 'NorthKit: Inventory System'
-  packageVersion: 1.0
-  assetPath: Assets/NorthKit/Core/Scripts/InputConfig.cs
-  uploadId: 1026940

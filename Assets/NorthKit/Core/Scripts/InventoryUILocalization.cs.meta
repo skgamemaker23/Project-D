@@ -1,9 +1,0 @@
-fileFormatVersion: 2
-guid: 523b42a0f9c6c30409c18135462e1c39
-AssetOrigin:
-  serializedVersion: 1
-  productId: 400710
-  packageName: 'NorthKit: Inventory System'
-  packageVersion: 1.0
-  assetPath: Assets/NorthKit/Core/Scripts/InventoryUILocalization.cs
-  uploadId: 1026940

@@ -1,9 +1,0 @@
-fileFormatVersion: 2
-guid: a3f42215c90d9954a990480765f0f9f1
-AssetOrigin:
-  serializedVersion: 1
-  productId: 400710
-  packageName: 'NorthKit: Inventory System'
-  packageVersion: 1.0
-  assetPath: Assets/NorthKit/Core/Scripts/ItemDropper.cs
-  uploadId: 1026940

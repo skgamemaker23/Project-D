@@ -1,9 +1,0 @@
-fileFormatVersion: 2
-guid: b5bb5eecb7e8f39489bc35677e747ee7
-AssetOrigin:
-  serializedVersion: 1
-  productId: 400710
-  packageName: 'NorthKit: Inventory System'
-  packageVersion: 1.0
-  assetPath: Assets/NorthKit/Inventory/Scripts/StorageWindow.cs
-  uploadId: 1026940

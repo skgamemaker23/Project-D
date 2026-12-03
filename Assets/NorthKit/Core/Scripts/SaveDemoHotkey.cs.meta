@@ -1,9 +1,0 @@
-fileFormatVersion: 2
-guid: c7487e572064eff4f88855d75247d615
-AssetOrigin:
-  serializedVersion: 1
-  productId: 400710
-  packageName: 'NorthKit: Inventory System'
-  packageVersion: 1.0
-  assetPath: Assets/NorthKit/Core/Scripts/SaveDemoHotkey.cs
-  uploadId: 1026940

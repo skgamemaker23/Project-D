@@ -1,9 +1,0 @@
-fileFormatVersion: 2
-guid: 0a80b6717bf83994c91977b2fa944476
-AssetOrigin:
-  serializedVersion: 1
-  productId: 400710
-  packageName: 'NorthKit: Inventory System'
-  packageVersion: 1.0
-  assetPath: Assets/NorthKit/Inventory/Scripts/InventorySaveParticipant.cs
-  uploadId: 1026940

@@ -1,9 +1,0 @@
-fileFormatVersion: 2
-guid: 7e605cd21f2a033409ce314ea6c745ef
-AssetOrigin:
-  serializedVersion: 1
-  productId: 400710
-  packageName: 'NorthKit: Inventory System'
-  packageVersion: 1.0
-  assetPath: Assets/NorthKit/Core/Scripts/GameEvents.cs
-  uploadId: 1026940

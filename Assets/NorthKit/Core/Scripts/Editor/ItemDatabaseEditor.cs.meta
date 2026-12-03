@@ -1,9 +1,0 @@
-fileFormatVersion: 2
-guid: b1a6f2daef42e9e46a5171bea82c8179
-AssetOrigin:
-  serializedVersion: 1
-  productId: 400710
-  packageName: 'NorthKit: Inventory System'
-  packageVersion: 1.0
-  assetPath: Assets/NorthKit/Core/Scripts/Editor/ItemDatabaseEditor.cs
-  uploadId: 1026940

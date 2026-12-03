@@ -1,9 +1,0 @@
-fileFormatVersion: 2
-guid: ba022d76076b8f04c8ea5ab6d510ad27
-AssetOrigin:
-  serializedVersion: 1
-  productId: 400710
-  packageName: 'NorthKit: Inventory System'
-  packageVersion: 1.0
-  assetPath: Assets/NorthKit/Core/Scripts/IHitReceiver.cs
-  uploadId: 1026940

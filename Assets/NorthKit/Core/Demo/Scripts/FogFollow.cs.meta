@@ -1,9 +1,0 @@
-fileFormatVersion: 2
-guid: 17fc7e64261f87c49893cabc8d4e45ba
-AssetOrigin:
-  serializedVersion: 1
-  productId: 400710
-  packageName: 'NorthKit: Inventory System'
-  packageVersion: 1.0
-  assetPath: Assets/NorthKit/Core/Demo/Scripts/FogFollow.cs
-  uploadId: 1026940

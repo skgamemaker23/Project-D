@@ -1,9 +1,0 @@
-fileFormatVersion: 2
-guid: 069000db88071ad4a90f7bf4294e6e54
-AssetOrigin:
-  serializedVersion: 1
-  productId: 400710
-  packageName: 'NorthKit: Inventory System'
-  packageVersion: 1.0
-  assetPath: Assets/NorthKit/Core/Scripts/CraftingEngine.cs
-  uploadId: 1026940

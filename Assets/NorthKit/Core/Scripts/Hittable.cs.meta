@@ -1,9 +1,0 @@
-fileFormatVersion: 2
-guid: 4770af90f73a1464dbdc5e731e6605a8
-AssetOrigin:
-  serializedVersion: 1
-  productId: 400710
-  packageName: 'NorthKit: Inventory System'
-  packageVersion: 1.0
-  assetPath: Assets/NorthKit/Core/Scripts/Hittable.cs
-  uploadId: 1026940

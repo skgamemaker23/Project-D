@@ -1,9 +1,0 @@
-fileFormatVersion: 2
-guid: badc2cedf2aa4784e887d7fb03ff2762
-AssetOrigin:
-  serializedVersion: 1
-  productId: 400710
-  packageName: 'NorthKit: Inventory System'
-  packageVersion: 1.0
-  assetPath: Assets/NorthKit/Core/Scripts/RecipeBook.cs
-  uploadId: 1026940

@@ -1,5 +1,4 @@
-using EasyTransition;
-using Unity.Mathematics;
+using PixeLadder.EasyTransition;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -12,11 +11,11 @@ public class mainmenu : MonoBehaviour
 
     public GameObject credits;
 
-    
+    public TransitionEffect transition;
 
     public void Play(string _sceneName)
     {
-        SceneManager.LoadScene(_sceneName);
+        SceneTransitioner.Instance.LoadScene(_sceneName, transition);
     }
     public void HowToPlay()
     {

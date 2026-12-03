@@ -1,9 +1,0 @@
-fileFormatVersion: 2
-guid: 64e5b99cee0ccca4b966ce84bf40362e
-AssetOrigin:
-  serializedVersion: 1
-  productId: 400710
-  packageName: 'NorthKit: Inventory System'
-  packageVersion: 1.0
-  assetPath: Assets/NorthKit/Core/Scripts/Editor/OpenAITranslator.cs
-  uploadId: 1026940

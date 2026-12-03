@@ -1,9 +1,0 @@
-fileFormatVersion: 2
-guid: 5c632898b8ebec44abcd679d9cde8904
-AssetOrigin:
-  serializedVersion: 1
-  productId: 400710
-  packageName: 'NorthKit: Inventory System'
-  packageVersion: 1.0
-  assetPath: Assets/NorthKit/Core/Scripts/HarvestRouter.cs
-  uploadId: 1026940

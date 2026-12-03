@@ -1,9 +1,0 @@
-fileFormatVersion: 2
-guid: 1bf89d6fd028a924f8275b17b5929757
-AssetOrigin:
-  serializedVersion: 1
-  productId: 400710
-  packageName: 'NorthKit: Inventory System'
-  packageVersion: 1.0
-  assetPath: Assets/NorthKit/Core/Scripts/UIInputGate.cs
-  uploadId: 1026940

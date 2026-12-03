@@ -1,9 +1,0 @@
-fileFormatVersion: 2
-guid: 4fd1695bb20b4d44ea9eafc57ada2437
-AssetOrigin:
-  serializedVersion: 1
-  productId: 400710
-  packageName: 'NorthKit: Inventory System'
-  packageVersion: 1.0
-  assetPath: Assets/NorthKit/Core/Scripts/StationMarker.cs
-  uploadId: 1026940

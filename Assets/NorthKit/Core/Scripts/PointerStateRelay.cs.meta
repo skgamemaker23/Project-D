@@ -1,9 +1,0 @@
-fileFormatVersion: 2
-guid: bd129f639c1bdc842941f0c3c140e04a
-AssetOrigin:
-  serializedVersion: 1
-  productId: 400710
-  packageName: 'NorthKit: Inventory System'
-  packageVersion: 1.0
-  assetPath: Assets/NorthKit/Core/Scripts/PointerStateRelay.cs
-  uploadId: 1026940

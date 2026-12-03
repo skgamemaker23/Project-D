@@ -1,9 +1,0 @@
-fileFormatVersion: 2
-guid: 88de1e663650172459730904a0816cf4
-AssetOrigin:
-  serializedVersion: 1
-  productId: 400710
-  packageName: 'NorthKit: Inventory System'
-  packageVersion: 1.0
-  assetPath: Assets/NorthKit/Core/Scripts/Editor/LocStringsTableWindow.cs
-  uploadId: 1026940

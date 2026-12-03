@@ -1,9 +1,0 @@
-fileFormatVersion: 2
-guid: 7552f6bab54926a47bbb0d80e75c8c0f
-AssetOrigin:
-  serializedVersion: 1
-  productId: 400710
-  packageName: 'NorthKit: Inventory System'
-  packageVersion: 1.0
-  assetPath: Assets/NorthKit/Core/Scripts/GameClock.cs
-  uploadId: 1026940
