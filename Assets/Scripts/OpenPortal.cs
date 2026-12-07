@@ -1,7 +1,7 @@
 
 using UnityEngine;
 
-public class Portal : MonoBehaviour
+public class OpenPortal : MonoBehaviour
 {
     public float speed = 2f;
     public bool open = false;
@@ -10,13 +10,14 @@ public class Portal : MonoBehaviour
     private float openDuration = 6f;
 
     private Vector3 targetPosition;
+   
 
     private void Start()
     {
         targetPosition = transform.position + new Vector3(0f, 0f, 2f);
     }
 
-    public void OpenPortal()
+    public void Open()
     {
         open = true;
         timer = 0f;
@@ -38,6 +39,7 @@ public class Portal : MonoBehaviour
                 transform.position == targetPosition)
             {
                 open = false;
+                
             }
         }
     }

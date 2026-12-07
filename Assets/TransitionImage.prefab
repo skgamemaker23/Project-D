@@ -58,7 +58,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 2100000, guid: 9c3b3e3b3325af445a261fe0e2c9524a, type: 2}
-  m_Color: {r: 0.22261506, g: 0.12677999, b: 0.3490566, a: 1}
+  m_Color: {r: 0.1355365, g: 0.22871795, b: 0.5597484, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
