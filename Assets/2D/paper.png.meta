@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: aa033d65043dc814b89d65df3a0566f0
+guid: 6f904e6441433a246afaeac137742b07
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4198794672902290927
-    second: howtoplay_0
+      213: -1469909079130451432
+    second: paper_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -124,24 +124,11 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WindowsStoreApps
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: howtoplay_0
+      name: paper_0
       rect:
         serializedVersion: 2
         x: 0
@@ -156,8 +143,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: fedb423428d154a30800000000000000
-      internalID: 4198794672902290927
+      spriteID: 812de4efa75d99be0800000000000000
+      internalID: -1469909079130451432
       vertices: []
       indices: 
       edges: []

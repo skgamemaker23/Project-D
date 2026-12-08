@@ -1,117 +1,82 @@
+using System.Collections;
+using EasyPeasyFirstPersonController;
 using UnityEngine;
-using UnityEngine.Events;
-using System.Collections.Generic;
 
-/// <summary>
-/// Lightweight inventory system using a simple list.
-/// Perfect for prototypes and jam games.
-/// </summary>
-/// 
-//got thhis from scriptsforunity.com
-public class SimpleInventory : MonoBehaviour
+
+public class inventory : MonoBehaviour
 {
-    [System.Serializable]
-    public class ItemEntry
-    {
-        public string itemId;
-        public int quantity;
+    public GameObject inventoryUI;
+    public GameObject player;
+    private bool InventoryOpen = false;
+    public GameObject page1; 
+    public GameObject page2;
+    public GameObject page3;
 
-        public ItemEntry(string id, int qty)
+    public bool page1Collected = false;
+    public bool page2Collected = false;
+    public bool page3Collected = false;
+
+    public void ShowPage()
+    {
+        if (page1Collected)
         {
-            itemId = id;
-            quantity = qty;
+            page1.SetActive(true);
+        }
+       
+        if(page2Collected){
+            page2.SetActive(true);
+        }
+        if(page3Collected){
+            page3.SetActive(true);
+        }
+    }
+    void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.I))
+        {
+            ToggleInventory();
+        }
+        ShowPage();
+    }
+    void ToggleInventory()
+    {
+        InventoryOpen = !InventoryOpen;
+        inventoryUI.SetActive(InventoryOpen);
+
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+
+        // Enable or disable player movement and first-person controller based on inventory state
+        CharacterController controller = player.GetComponent<CharacterController>();
+        FirstPersonController easyController = player.GetComponent<FirstPersonController>();
+
+        
+        controller.enabled = !InventoryOpen; // Disable player movement when inventory is open
+        controller.enabled = InventoryOpen; // Enable player movement when inventory is closed
+        
+        easyController.enabled = !InventoryOpen; // Disable easy controller when inventory is open
+        easyController.enabled = InventoryOpen; // Enable easy controller when inventory is closed  
+        
+        Time.timeScale = InventoryOpen ? 0f : 1f; // Pause the game when inventory is open
+
+    }
+
+    public void CollectPage(int pageNumber)
+    {
+        // Mark the corresponding page as collected based on the page number
+        switch (pageNumber)
+        {
+            case 1: 
+                page1Collected = true;
+                break;
+            case 2:
+                page2Collected = true;
+                break;
+            case 3:
+                page3Collected = true;
+                break;
+            
         }
     }
 
-    [Header("Settings")]
-    [SerializeField] private int maxSlots = 20;
-    [SerializeField] private int maxStackSize = 99;
-
-    [Header("Events")]
-    public UnityEvent OnInventoryChanged;
-    public UnityEvent<string, int> OnItemAdded;
-    public UnityEvent<string, int> OnItemRemoved;
-
-    [SerializeField] private List<ItemEntry> items = new List<ItemEntry>();
-
-    /// <summary>Read-only access to inventory items.</summary>
-    public IReadOnlyList<ItemEntry> Items => items;
-
-    /// <summary>Number of unique item stacks.</summary>
-    public int SlotCount => items.Count;
-
-    /// <summary>
-    /// Add items to inventory. Returns the amount actually added.
-    /// </summary>
-    public int AddItem(string itemId, int quantity = 1)
-    {
-        int added = 0;
-
-        // Try to stack with existing
-        ItemEntry existing = items.Find(i => i.itemId == itemId);
-        if (existing != null)
-        {
-            int canAdd = Mathf.Min(quantity, maxStackSize - existing.quantity);
-            existing.quantity += canAdd;
-            added = canAdd;
-        }
-        else if (items.Count < maxSlots)
-        {
-            int toAdd = Mathf.Min(quantity, maxStackSize);
-            items.Add(new ItemEntry(itemId, toAdd));
-            added = toAdd;
-        }
-
-        if (added > 0)
-        {
-            OnItemAdded?.Invoke(itemId, added);
-            OnInventoryChanged?.Invoke();
-        }
-
-        return added;
-    }
-
-    /// <summary>
-    /// Remove items from inventory. Returns the amount actually removed.
-    /// </summary>
-    public int RemoveItem(string itemId, int quantity = 1)
-    {
-        ItemEntry existing = items.Find(i => i.itemId == itemId);
-        if (existing == null) return 0;
-
-        int removed = Mathf.Min(quantity, existing.quantity);
-        existing.quantity -= removed;
-
-        if (existing.quantity <= 0)
-            items.Remove(existing);
-
-        OnItemRemoved?.Invoke(itemId, removed);
-        OnInventoryChanged?.Invoke();
-
-        return removed;
-    }
-
-    /// <summary>Check if inventory contains at least 'quantity' of an item.</summary>
-    public bool HasItem(string itemId, int quantity = 1)
-    {
-        ItemEntry entry = items.Find(i => i.itemId == itemId);
-        return entry != null && entry.quantity >= quantity;
-    }
-
-    /// <summary>Get the quantity of an item in inventory.</summary>
-    public int GetItemCount(string itemId)
-    {
-        ItemEntry entry = items.Find(i => i.itemId == itemId);
-        return entry?.quantity ?? 0;
-    }
-
-    /// <summary>Clear all items from inventory.</summary>
-    public void Clear()
-    {
-        items.Clear();
-        OnInventoryChanged?.Invoke();
-    }
-
-    /// <summary>Check if inventory is full (all slots used).</summary>
-    public bool IsFull => items.Count >= maxSlots;
 }
