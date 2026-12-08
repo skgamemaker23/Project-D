@@ -12,9 +12,9 @@ public class inventory : MonoBehaviour
     public GameObject page2;
     public GameObject page3;
 
-    public bool page1Collected = false;
-    public bool page2Collected = false;
-    public bool page3Collected = false;
+    public static bool page1Collected = false;
+    public static bool page2Collected = false;
+    public static bool page3Collected = false;
 
     public void ShowPage()
     {
