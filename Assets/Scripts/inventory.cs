@@ -1,10 +1,12 @@
 using System.Collections;
 using EasyPeasyFirstPersonController;
 using UnityEngine;
+using DialogueEditor;
 
 
 public class inventory : MonoBehaviour
 {
+    //UI STUFF
     public GameObject inventoryUI;
     public GameObject player;
     private bool InventoryOpen = false;
@@ -12,9 +14,15 @@ public class inventory : MonoBehaviour
     public GameObject page2;
     public GameObject page3;
 
+    //DIALOGUE GO BACK TO ANANSI/PAGES FOUND
+    public NPCConversation conversation;
+
+    //PAGE COLLECTION
     public static bool page1Collected = false;
     public static bool page2Collected = false;
     public static bool page3Collected = false;
+    public static bool pagesFound = false;
+
 
     public void ShowPage()
     {
@@ -79,4 +87,15 @@ public class inventory : MonoBehaviour
         }
     }
 
+    public void PagesFound()
+    {
+        if(page1Collected && page2Collected && page3Collected)
+        {
+            pagesFound = true;
+        }
+        if (pagesFound)
+        {
+            ConversationManager.Instance.StartConversation(conversation);
+        }
+    }
 }
