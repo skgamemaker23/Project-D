@@ -3,16 +3,18 @@ using UnityEngine;
 
 public class AnansiDialogue : MonoBehaviour
 {
-    public NPCConversation conversation1;
-    public NPCConversation conversation2;
+    //foundpages 
+    public NPCConversation done;
+    //Ask questions
+    public NPCConversation NOTdone;
     public void CheckPages(){
         if (inventory.page1Collected && inventory.page2Collected && inventory.page3Collected)
         {
-            ConversationManager.Instance.StartConversation(conversation1);
+            ConversationManager.Instance.StartConversation(done);
         }
         else
         {
-            ConversationManager.Instance.StartConversation(conversation2);
+            ConversationManager.Instance.StartConversation(NOTdone);
         }
     }
 }

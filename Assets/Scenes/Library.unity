@@ -712,6 +712,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1923002937553393439, guid: f0b9b5ab7729bf6409dad7f1552b75cb, type: 3}
       insertIndex: -1
       addedObject: {fileID: 47878299}
+    - targetCorrespondingSourceObject: {fileID: 1923002937553393439, guid: f0b9b5ab7729bf6409dad7f1552b75cb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 47878303}
   m_SourcePrefab: {fileID: -5645937942226959685, guid: f0b9b5ab7729bf6409dad7f1552b75cb, type: 3}
 --- !u!4 &47878296 stripped
 Transform:
@@ -796,6 +799,24 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 1
         m_CallState: 2
+--- !u!114 &47878303
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 47878297}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5fea29bb7c508c244a1f805a5fd3fc4d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Outline
+  outlineMode: 0
+  outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  outlineWidth: 2
+  precomputeOutline: 0
+  bakeKeys: []
+  bakeValues: []
 --- !u!1 &49254640
 GameObject:
   m_ObjectHideFlags: 0
@@ -6141,7 +6162,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueEditor.NPCConversation
   CurrentIDCounter: 12
-  json: '{"Options":[{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":5}],"EditorInfo":{"isRoot":false,"xPos":-315.6666,"yPos":346.6668},"ID":2,"ParamActions":[],"TMPFontGUID":null,"Text":"Hit the Switch","parentUIDs":[1],"SpeechUID":-1},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":4}],"EditorInfo":{"isRoot":false,"xPos":-293.666718,"yPos":493.333435},"ID":3,"ParamActions":[],"TMPFontGUID":null,"Text":"Don''t","parentUIDs":[1],"SpeechUID":-1},{"Connections":[],"EditorInfo":{"isRoot":false,"xPos":419.667816,"yPos":64.33342},"ID":10,"ParamActions":[],"TMPFontGUID":null,"Text":"HECK YEAH! ","parentUIDs":[9],"SpeechUID":-1},{"Connections":[],"EditorInfo":{"isRoot":false,"xPos":403.00058,"yPos":255.666779},"ID":11,"ParamActions":[],"TMPFontGUID":null,"Text":"NO WAY! ","parentUIDs":[9],"SpeechUID":-1}],"Parameters":[],"SpeechNodes":[{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":1}],"EditorInfo":{"isRoot":true,"xPos":-840.666748,"yPos":404.6667},"ID":0,"ParamActions":[],"TMPFontGUID":null,"Text":"Huh...the shelf looks fine...","parentUIDs":[],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableOptionConnection:#DialogueEditor","Conditions":[],"NodeUID":2},{"__type":"EditableOptionConnection:#DialogueEditor","Conditions":[],"NodeUID":3}],"EditorInfo":{"isRoot":false,"xPos":-588.666,"yPos":414.667053},"ID":1,"ParamActions":[],"TMPFontGUID":null,"Text":"Wait what''s that? Looks like some kind of switch? ","parentUIDs":[0],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[],"EditorInfo":{"isRoot":false,"xPos":-4.66687,"yPos":512.667053},"ID":4,"ParamActions":[],"TMPFontGUID":null,"Text":"I''m probably just imagining things","parentUIDs":[3],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Liibrarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":9}],"EditorInfo":{"isRoot":false,"xPos":-54.3338,"yPos":171.000153},"ID":5,"ParamActions":[],"TMPFontGUID":null,"Text":"!!!","parentUIDs":[2],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableOptionConnection:#DialogueEditor","Conditions":[],"NodeUID":10},{"__type":"EditableOptionConnection:#DialogueEditor","Conditions":[],"NodeUID":11}],"EditorInfo":{"isRoot":false,"xPos":205.667236,"yPos":150.666779},"ID":9,"ParamActions":[],"TMPFontGUID":null,"Text":"Should I enter the portal?!","parentUIDs":[5],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0}]}'
+  json: '{"Options":[{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":5}],"EditorInfo":{"isRoot":false,"xPos":-447.666473,"yPos":426.000153},"ID":2,"ParamActions":[],"TMPFontGUID":null,"Text":"Hit the Switch","parentUIDs":[1],"SpeechUID":-1},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":4}],"EditorInfo":{"isRoot":false,"xPos":-425.6666,"yPos":572.666748},"ID":3,"ParamActions":[],"TMPFontGUID":null,"Text":"Don''t","parentUIDs":[1],"SpeechUID":-1},{"Connections":[],"EditorInfo":{"isRoot":false,"xPos":287.667755,"yPos":143.666809},"ID":10,"ParamActions":[],"TMPFontGUID":null,"Text":"HECK YEAH! ","parentUIDs":[9],"SpeechUID":-1},{"Connections":[],"EditorInfo":{"isRoot":false,"xPos":271.000519,"yPos":335.000122},"ID":11,"ParamActions":[],"TMPFontGUID":null,"Text":"NO WAY! ","parentUIDs":[9],"SpeechUID":-1}],"Parameters":[],"SpeechNodes":[{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":1}],"EditorInfo":{"isRoot":true,"xPos":-972.6667,"yPos":484},"ID":0,"ParamActions":[],"TMPFontGUID":null,"Text":"Huh...the shelf looks fine...","parentUIDs":[],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableOptionConnection:#DialogueEditor","Conditions":[],"NodeUID":2},{"__type":"EditableOptionConnection:#DialogueEditor","Conditions":[],"NodeUID":3}],"EditorInfo":{"isRoot":false,"xPos":-720.665833,"yPos":494.000366},"ID":1,"ParamActions":[],"TMPFontGUID":null,"Text":"Wait what''s that? Looks like some kind of switch? ","parentUIDs":[0],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[],"EditorInfo":{"isRoot":false,"xPos":-136.6668,"yPos":592.000366},"ID":4,"ParamActions":[],"TMPFontGUID":null,"Text":"I''m probably just imagining things","parentUIDs":[3],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Liibrarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":9}],"EditorInfo":{"isRoot":false,"xPos":-186.333542,"yPos":250.3335},"ID":5,"ParamActions":[],"TMPFontGUID":null,"Text":"!!!","parentUIDs":[2],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableOptionConnection:#DialogueEditor","Conditions":[],"NodeUID":10},{"__type":"EditableOptionConnection:#DialogueEditor","Conditions":[],"NodeUID":11}],"EditorInfo":{"isRoot":false,"xPos":73.66704,"yPos":230.000122},"ID":9,"ParamActions":[],"TMPFontGUID":null,"Text":"Should I enter the portal?!","parentUIDs":[5],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0}]}'
   saveVersion: 110
   DefaultName: 
   DefaultSprite: {fileID: 0}
@@ -6510,6 +6531,9 @@ GameObject:
   - component: {fileID: 406114544}
   - component: {fileID: 406114543}
   - component: {fileID: 406114596}
+  - component: {fileID: 406114599}
+  - component: {fileID: 406114598}
+  - component: {fileID: 406114597}
   m_Layer: 0
   m_Name: ConversationEventInfo
   m_TagString: Untagged
@@ -6560,6 +6584,54 @@ MonoBehaviour:
           m_BoolArgument: 1
         m_CallState: 2
       - m_Target: {fileID: 856084608}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1524356825}
+        m_TargetAssemblyTypeName: UnityEngine.CharacterController, UnityEngine
+        m_MethodName: set_enabled
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+      - m_Target: {fileID: 1524356824}
+        m_TargetAssemblyTypeName: EasyPeasyFirstPersonController.FirstPersonController, Assembly-CSharp
+        m_MethodName: set_enabled
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+      - m_Target: {fileID: 1671125758}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+      - m_Target: {fileID: 523007688}
         m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
         m_MethodName: SetActive
         m_Mode: 6
@@ -6767,6 +6839,54 @@ MonoBehaviour:
           m_BoolArgument: 1
         m_CallState: 2
       - m_Target: {fileID: 328841474}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+      - m_Target: {fileID: 1524356825}
+        m_TargetAssemblyTypeName: UnityEngine.CharacterController, UnityEngine
+        m_MethodName: set_enabled
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+      - m_Target: {fileID: 1524356824}
+        m_TargetAssemblyTypeName: EasyPeasyFirstPersonController.FirstPersonController, Assembly-CSharp
+        m_MethodName: set_enabled
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+      - m_Target: {fileID: 523007688}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1671125758}
         m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
         m_MethodName: SetActive
         m_Mode: 6
@@ -7622,6 +7742,147 @@ MonoBehaviour:
   NodeID: 66
   TMPFont: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   Icon: {fileID: 21300000, guid: 4668e563eb82e3548bacf1825273ef9f, type: 3}
+  Audio: {fileID: 0}
+--- !u!114 &406114597
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 406114541}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00abedce3cdbbba46bf2d86c9518c9f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueEditor.NodeEventHolder
+  Event:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 328841474}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+      - m_Target: {fileID: 856084608}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1524356825}
+        m_TargetAssemblyTypeName: UnityEngine.CharacterController, UnityEngine
+        m_MethodName: set_enabled
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+      - m_Target: {fileID: 1524356824}
+        m_TargetAssemblyTypeName: EasyPeasyFirstPersonController.FirstPersonController, Assembly-CSharp
+        m_MethodName: set_enabled
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+      - m_Target: {fileID: 882412563}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+      - m_Target: {fileID: 523007688}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1671125758}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+  NodeID: 69
+  TMPFont: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  Icon: {fileID: 21300000, guid: 4668e563eb82e3548bacf1825273ef9f, type: 3}
+  Audio: {fileID: 0}
+--- !u!114 &406114598
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 406114541}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00abedce3cdbbba46bf2d86c9518c9f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueEditor.NodeEventHolder
+  Event:
+    m_PersistentCalls:
+      m_Calls: []
+  NodeID: 68
+  TMPFont: {fileID: 11400000, guid: 6b268bb7c5af4fe4396d72a7575a35b8, type: 2}
+  Icon: {fileID: 0}
+  Audio: {fileID: 0}
+--- !u!114 &406114599
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 406114541}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00abedce3cdbbba46bf2d86c9518c9f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueEditor.NodeEventHolder
+  Event:
+    m_PersistentCalls:
+      m_Calls: []
+  NodeID: 67
+  TMPFont: {fileID: 11400000, guid: 6b268bb7c5af4fe4396d72a7575a35b8, type: 2}
+  Icon: {fileID: 0}
   Audio: {fileID: 0}
 --- !u!1 &409541413 stripped
 GameObject:
@@ -15060,7 +15321,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueEditor.NPCConversation
   CurrentIDCounter: 14
-  json: '{"Options":[],"Parameters":[],"SpeechNodes":[{"Connections":[],"EditorInfo":{"isRoot":true,"xPos":270.6667,"yPos":22},"ID":0,"ParamActions":[],"TMPFontGUID":null,"Text":"I''ve the 3 pages! Let''s go back to Anansi ","parentUIDs":[],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0}]}'
+  json: '{"Options":[],"Parameters":[],"SpeechNodes":[{"Connections":[],"EditorInfo":{"isRoot":true,"xPos":91.66666,"yPos":56.0000076},"ID":0,"ParamActions":[],"TMPFontGUID":null,"Text":"I''ve the 3 pages! Let''s go back to Anansi ","parentUIDs":[],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0}]}'
   saveVersion: 110
   DefaultName: 
   DefaultSprite: {fileID: 0}
@@ -23833,7 +24094,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3900108755196472086, guid: d9fa78e8c3c4f2b4b8f7f77ca8426cca, type: 3}
       propertyPath: ScrollSpeed
-      value: 0.8
+      value: 0.2
       objectReference: {fileID: 0}
     - target: {fileID: 3900108755196472086, guid: d9fa78e8c3c4f2b4b8f7f77ca8426cca, type: 3}
       propertyPath: AllowMouseInteraction
@@ -24414,7 +24675,7 @@ MonoBehaviour:
   canvasRenderMode: 0
   targetCamera: {fileID: 0}
   canvasSortingOrder: 999
-  blockUIInteraction: 1
+  blockUIInteraction: 0
   defaultTransition: {fileID: 11400000, guid: 922a16f45b7c6ec47bdf62d80f8ebeda, type: 2}
   OnTransitionStart:
     m_PersistentCalls:
@@ -24527,7 +24788,7 @@ MonoBehaviour:
   page1: {fileID: 70072024}
   page2: {fileID: 1351855967}
   page3: {fileID: 1368786671}
-  conversation: {fileID: 738690838}
+  threepagesfound: {fileID: 738690838}
 --- !u!4 &1088103114
 Transform:
   m_ObjectHideFlags: 0
@@ -26082,8 +26343,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 989a49a95dfc6ab49b9ab1e698116f68, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnansiDialogue
-  conversation1: {fileID: 2061679423}
-  conversation2: {fileID: 0}
+  done: {fileID: 1256931416}
+  NOTdone: {fileID: 2061679423}
 --- !u!4 &1183125085
 Transform:
   m_ObjectHideFlags: 0
@@ -27771,7 +28032,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueEditor.NPCConversation
   CurrentIDCounter: 15
-  json: '{"Options":[],"Parameters":[],"SpeechNodes":[{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":12}],"EditorInfo":{"isRoot":true,"xPos":-146.666656,"yPos":228.000015},"ID":0,"ParamActions":[],"TMPFontGUID":null,"Text":"I found all the pages","parentUIDs":[],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":13}],"EditorInfo":{"isRoot":false,"xPos":126.333405,"yPos":169.333359},"ID":12,"ParamActions":[],"TMPFontGUID":null,"Text":"Perfect! ","parentUIDs":[0],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":14}],"EditorInfo":{"isRoot":false,"xPos":399.666748,"yPos":152.666672},"ID":13,"ParamActions":[],"TMPFontGUID":null,"Text":"Now you''re ready to place each page back into it''s story! ","parentUIDs":[12],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[],"EditorInfo":{"isRoot":false,"xPos":729.0002,"yPos":56.666687},"ID":14,"ParamActions":[],"TMPFontGUID":null,"Text":"Let''s do it! ","parentUIDs":[13],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0}]}'
+  json: '{"Options":[],"Parameters":[],"SpeechNodes":[{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":12}],"EditorInfo":{"isRoot":true,"xPos":-157.666656,"yPos":190.666687},"ID":0,"ParamActions":[],"TMPFontGUID":null,"Text":"I found all the pages","parentUIDs":[],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":13}],"EditorInfo":{"isRoot":false,"xPos":115.3334,"yPos":132.000031},"ID":12,"ParamActions":[],"TMPFontGUID":null,"Text":"Perfect! ","parentUIDs":[0],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":14}],"EditorInfo":{"isRoot":false,"xPos":388.666718,"yPos":115.333344},"ID":13,"ParamActions":[],"TMPFontGUID":null,"Text":"Now you''re ready to place each page back into it''s story! ","parentUIDs":[12],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[],"EditorInfo":{"isRoot":false,"xPos":718.0002,"yPos":19.3333588},"ID":14,"ParamActions":[],"TMPFontGUID":null,"Text":"Let''s do it! ","parentUIDs":[13],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0}]}'
   saveVersion: 110
   DefaultName: 
   DefaultSprite: {fileID: 0}
@@ -30105,7 +30366,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueEditor.NPCConversation
   CurrentIDCounter: 12
-  json: '{"Options":[{"Connections":[],"EditorInfo":{"isRoot":false,"xPos":241.0022,"yPos":155.666656},"ID":10,"ParamActions":[],"TMPFontGUID":null,"Text":"HECK YEAH! ","parentUIDs":[9],"SpeechUID":-1},{"Connections":[],"EditorInfo":{"isRoot":false,"xPos":219.001465,"yPos":566.333252},"ID":11,"ParamActions":[],"TMPFontGUID":null,"Text":"NO WAY! ","parentUIDs":[9],"SpeechUID":-1}],"Parameters":[],"SpeechNodes":[{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":9}],"EditorInfo":{"isRoot":true,"xPos":-563.333252,"yPos":404.666656},"ID":0,"ParamActions":[],"TMPFontGUID":null,"Text":"!!!","parentUIDs":[],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableOptionConnection:#DialogueEditor","Conditions":[],"NodeUID":10},{"__type":"EditableOptionConnection:#DialogueEditor","Conditions":[],"NodeUID":11}],"EditorInfo":{"isRoot":false,"xPos":-292.3316,"yPos":346.000031},"ID":9,"ParamActions":[],"TMPFontGUID":null,"Text":"Should I enter the portal?!","parentUIDs":[0],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0}]}'
+  json: '{"Options":[{"Connections":[],"EditorInfo":{"isRoot":false,"xPos":439.668884,"yPos":114.333328},"ID":10,"ParamActions":[],"TMPFontGUID":null,"Text":"HECK YEAH! ","parentUIDs":[9],"SpeechUID":-1},{"Connections":[],"EditorInfo":{"isRoot":false,"xPos":417.668152,"yPos":524.999756},"ID":11,"ParamActions":[],"TMPFontGUID":null,"Text":"NO WAY! ","parentUIDs":[9],"SpeechUID":-1}],"Parameters":[],"SpeechNodes":[{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":9}],"EditorInfo":{"isRoot":true,"xPos":-364.666656,"yPos":363.333344},"ID":0,"ParamActions":[],"TMPFontGUID":null,"Text":"!!!","parentUIDs":[],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableOptionConnection:#DialogueEditor","Conditions":[],"NodeUID":10},{"__type":"EditableOptionConnection:#DialogueEditor","Conditions":[],"NodeUID":11}],"EditorInfo":{"isRoot":false,"xPos":-93.66499,"yPos":304.6667},"ID":9,"ParamActions":[],"TMPFontGUID":null,"Text":"Should I enter the portal?!","parentUIDs":[0],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0}]}'
   saveVersion: 110
   DefaultName: 
   DefaultSprite: {fileID: 0}
@@ -33334,7 +33595,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 81a072612f6a71b47bc43e9750b8fb6d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInteractions
-  playereach: 2
+  playereach: 1.5
 --- !u!114 &1524356821
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -34635,8 +34896,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 83189876d4d389f43b7dd2e925aa112e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueEditor.NPCConversation
-  CurrentIDCounter: 67
-  json: '{"Options":[{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":20}],"EditorInfo":{"isRoot":false,"xPos":838.9834,"yPos":156.999557},"ID":18,"ParamActions":[],"TMPFontGUID":null,"Text":"Y-yeah","parentUIDs":[16],"SpeechUID":-1},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":22}],"EditorInfo":{"isRoot":false,"xPos":880.980469,"yPos":368.3333},"ID":19,"ParamActions":[],"TMPFontGUID":null,"Text":"No...","parentUIDs":[16],"SpeechUID":-1},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":47}],"EditorInfo":{"isRoot":false,"xPos":7448.3335,"yPos":88.99965},"ID":45,"ParamActions":[],"TMPFontGUID":null,"Text":"Okay I''ll help ","parentUIDs":[43],"SpeechUID":-1},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":57}],"EditorInfo":{"isRoot":false,"xPos":7450.99854,"yPos":256.999756},"ID":46,"ParamActions":[],"TMPFontGUID":null,"Text":"Why should I care? ","parentUIDs":[43],"SpeechUID":-1},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":47}],"EditorInfo":{"isRoot":false,"xPos":9382.343,"yPos":91.66608},"ID":63,"ParamActions":[],"TMPFontGUID":null,"Text":"It does. ","parentUIDs":[62],"SpeechUID":-1},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":65}],"EditorInfo":{"isRoot":false,"xPos":9324.338,"yPos":316.999817},"ID":64,"ParamActions":[],"TMPFontGUID":null,"Text":"I''m still not convinced...","parentUIDs":[62],"SpeechUID":-1}],"Parameters":[],"SpeechNodes":[{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":66}],"EditorInfo":{"isRoot":true,"xPos":-767.333252,"yPos":375.3333},"ID":0,"ParamActions":[],"TMPFontGUID":null,"Text":"Woa! You - You''re like actually a spider person...Uh Excuse me? ","parentUIDs":[],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":14}],"EditorInfo":{"isRoot":false,"xPos":-210.327682,"yPos":328.666443},"ID":13,"ParamActions":[],"TMPFontGUID":null,"Text":"Th-The li-librarian? ","parentUIDs":[66],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":15}],"EditorInfo":{"isRoot":false,"xPos":66.3298645,"yPos":328.6662},"ID":14,"ParamActions":[],"TMPFontGUID":null,"Text":"You don''t sound very sure.","parentUIDs":[13],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Stranger","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":16}],"EditorInfo":{"isRoot":false,"xPos":361.6463,"yPos":211.9998},"ID":15,"ParamActions":[],"TMPFontGUID":null,"Text":"I - I''m sorrry I - I''m not really used to going through portals and seeing spider people so - ","parentUIDs":[14],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableOptionConnection:#DialogueEditor","Conditions":[],"NodeUID":18},{"__type":"EditableOptionConnection:#DialogueEditor","Conditions":[],"NodeUID":19}],"EditorInfo":{"isRoot":false,"xPos":606.9796,"yPos":266.666321},"ID":16,"ParamActions":[],"TMPFontGUID":null,"Text":"Really? Are you afraid of spiders? ","parentUIDs":[15],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Stranger","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":21}],"EditorInfo":{"isRoot":false,"xPos":1072.97192,"yPos":97.33293},"ID":20,"ParamActions":[],"TMPFontGUID":null,"Text":"I see. I''m sorry to have frightened you. ","parentUIDs":[18],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Stranger","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":23}],"EditorInfo":{"isRoot":false,"xPos":1316.96924,"yPos":105.999619},"ID":21,"ParamActions":[],"TMPFontGUID":null,"Text":"Oh no it''s all good you um...You uhhh are what you are? Sorry. I''m still trying to figure out if I''m dreaming or not. ","parentUIDs":[20],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":26}],"EditorInfo":{"isRoot":false,"xPos":1135.64111,"yPos":366.6667},"ID":22,"ParamActions":[],"TMPFontGUID":null,"Text":"That''s good because I could use your help. ","parentUIDs":[19],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Stranger","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":24}],"EditorInfo":{"isRoot":false,"xPos":1552.97485,"yPos":111.999619},"ID":23,"ParamActions":[],"TMPFontGUID":null,"Text":"I can promise you''re not dreaming. You must be the new librarian, yes? ","parentUIDs":[21],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Stranger","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":25}],"EditorInfo":{"isRoot":false,"xPos":1816.31226,"yPos":111.332993},"ID":24,"ParamActions":[],"TMPFontGUID":null,"Text":"I am...","parentUIDs":[23],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":26}],"EditorInfo":{"isRoot":false,"xPos":2116.97681,"yPos":115.332932},"ID":25,"ParamActions":[],"TMPFontGUID":null,"Text":"Good because I could use your help. ","parentUIDs":[24],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Stranger","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":27}],"EditorInfo":{"isRoot":false,"xPos":2371.64771,"yPos":266.6662},"ID":26,"ParamActions":[],"TMPFontGUID":null,"Text":"My help? Not to be rude but I don''t even know who you are!","parentUIDs":[22,25],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":28}],"EditorInfo":{"isRoot":false,"xPos":2668.30933,"yPos":271.3332},"ID":27,"ParamActions":[],"TMPFontGUID":null,"Text":"How rude of me! I forgot to introduce myself! I am Anansi. The keeper of stories. ","parentUIDs":[26],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Stranger","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":29}],"EditorInfo":{"isRoot":false,"xPos":2969.64819,"yPos":266.666321},"ID":28,"ParamActions":[],"TMPFontGUID":null,"Text":"The? Keeper? ","parentUIDs":[27],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":30}],"EditorInfo":{"isRoot":false,"xPos":3234.304,"yPos":256.666382},"ID":29,"ParamActions":[],"TMPFontGUID":null,"Text":"You could say I''m the first librarian in a sense. ","parentUIDs":[28],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":31}],"EditorInfo":{"isRoot":false,"xPos":3516.30737,"yPos":271.3333},"ID":30,"ParamActions":[],"TMPFontGUID":null,"Text":"Uhhhh okay...so you''re like...immortal? ","parentUIDs":[29],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":32}],"EditorInfo":{"isRoot":false,"xPos":3776.97388,"yPos":257.999573},"ID":31,"ParamActions":[],"TMPFontGUID":null,"Text":"Yes. I am the one who brought stories to mankind many ages ago and I keep them alive - with help of course. ","parentUIDs":[30],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":33}],"EditorInfo":{"isRoot":false,"xPos":4028.97,"yPos":253.333054},"ID":32,"ParamActions":[],"TMPFontGUID":null,"Text":"Wait wait wait! You mean to say that the stories are like...real? ","parentUIDs":[31],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":34}],"EditorInfo":{"isRoot":false,"xPos":4368.309,"yPos":246.666367},"ID":33,"ParamActions":[],"TMPFontGUID":null,"Text":"All stories hold some truth ","parentUIDs":[32],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi ","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":35}],"EditorInfo":{"isRoot":false,"xPos":4620.30762,"yPos":229.333},"ID":34,"ParamActions":[],"TMPFontGUID":null,"Text":"That''s a bit cryptic...so what do you need my help with? ","parentUIDs":[33],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":36}],"EditorInfo":{"isRoot":false,"xPos":4940.96533,"yPos":225.33287},"ID":35,"ParamActions":[],"TMPFontGUID":null,"Text":"Unfortunately some pages have been lost. I''ve searched the library but I can''t seem to find them. I believe they''re in your world.  ","parentUIDs":[34],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":37}],"EditorInfo":{"isRoot":false,"xPos":5242.971,"yPos":225.999557},"ID":36,"ParamActions":[],"TMPFontGUID":null,"Text":"Wait. My world? As in like, the real library? ","parentUIDs":[35],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":38}],"EditorInfo":{"isRoot":false,"xPos":5496.96875,"yPos":159.332809},"ID":37,"ParamActions":[],"TMPFontGUID":null,"Text":"Exactly. This library here is more of a pocket dimension where myths are recorded. I can''t access the main world at the moment, which is why it''s incredible luck you showed up. ","parentUIDs":[36],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":39}],"EditorInfo":{"isRoot":false,"xPos":5766.29932,"yPos":224.666245},"ID":38,"ParamActions":[],"TMPFontGUID":null,"Text":"Okay...So these pages are apart of myths? How''d they get in my world?  ","parentUIDs":[37],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":40}],"EditorInfo":{"isRoot":false,"xPos":6036.971,"yPos":213.9995},"ID":39,"ParamActions":[],"TMPFontGUID":null,"Text":"Well that''s the tragic part. The less people care about stories, the more they fall apart. Pages lose their tether to this library and fall into your world where they''re discarded. ","parentUIDs":[38],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi ","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":41}],"EditorInfo":{"isRoot":false,"xPos":6268.969,"yPos":219.999435},"ID":40,"ParamActions":[],"TMPFontGUID":null,"Text":"Wait so what happens if they get \"lost?\" What happens if you can''t put ''em back? ","parentUIDs":[39],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":42}],"EditorInfo":{"isRoot":false,"xPos":6544.304,"yPos":212.666183},"ID":41,"ParamActions":[],"TMPFontGUID":null,"Text":"The myth becomes lost forever. The memory of it fades from humanity along with every cultural tie to it. Like it never existed in the first place.  ","parentUIDs":[40],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi ","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":43}],"EditorInfo":{"isRoot":false,"xPos":6851.646,"yPos":200.666428},"ID":42,"ParamActions":[],"TMPFontGUID":null,"Text":"Wait so if the myth is gone does that mean all the mythical creatures go too? ","parentUIDs":[41],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableOptionConnection:#DialogueEditor","Conditions":[],"NodeUID":45},{"__type":"EditableOptionConnection:#DialogueEditor","Conditions":[],"NodeUID":46}],"EditorInfo":{"isRoot":false,"xPos":7163.65527,"yPos":167.999557},"ID":43,"ParamActions":[],"TMPFontGUID":null,"Text":"Exactly. You catch on quickly. The less people care about stories in your world, the more our world suffers. ","parentUIDs":[42],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":48}],"EditorInfo":{"isRoot":false,"xPos":7718.993,"yPos":61.9996338},"ID":47,"ParamActions":[],"TMPFontGUID":null,"Text":"What do I need to do?","parentUIDs":[45,63],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":49}],"EditorInfo":{"isRoot":false,"xPos":8016.333,"yPos":-7.33380127},"ID":48,"ParamActions":[],"TMPFontGUID":null,"Text":"Check your library and search around for the missing pages. Then place them in the proper stories. Some stories are missing entire pages, while others are only missing pieces. Bring them back here and we can repair each story. ","parentUIDs":[47],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":50}],"EditorInfo":{"isRoot":false,"xPos":8270.995,"yPos":32.6662},"ID":49,"ParamActions":[],"TMPFontGUID":null,"Text":"So find page, put it in the book, stories fixed? Sounds easy enough. ","parentUIDs":[48],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":51}],"EditorInfo":{"isRoot":false,"xPos":8541.004,"yPos":-38.00049},"ID":50,"ParamActions":[],"TMPFontGUID":null,"Text":"Be careful little librarian. This library is old and full of secrets both from your world and mine. You never know what other forces are at play. ","parentUIDs":[49],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":52}],"EditorInfo":{"isRoot":false,"xPos":8763.673,"yPos":-48.6671143},"ID":51,"ParamActions":[],"TMPFontGUID":null,"Text":"Uhhhhhh okay...I''ll keep that in mind...","parentUIDs":[50],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":53}],"EditorInfo":{"isRoot":false,"xPos":8985.008,"yPos":-46.00049},"ID":52,"ParamActions":[],"TMPFontGUID":null,"Text":"Are you gonna elaborate on these dark forces or am I just gonna have to guess? ","parentUIDs":[51],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":54}],"EditorInfo":{"isRoot":false,"xPos":9265.676,"yPos":-68.6671143},"ID":53,"ParamActions":[],"TMPFontGUID":null,"Text":"I have full faith you''ll figure it out on your own. ","parentUIDs":[52],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":55}],"EditorInfo":{"isRoot":false,"xPos":9502.346,"yPos":-62.6671753},"ID":54,"ParamActions":[],"TMPFontGUID":null,"Text":"So we''re being crptic. Thanks. ","parentUIDs":[53],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":56}],"EditorInfo":{"isRoot":false,"xPos":9737.005,"yPos":-80.66705},"ID":55,"ParamActions":[],"TMPFontGUID":null,"Text":"Good luck little librarian. The fate of these stories, and the stability of our world, rest on your shoulders. ","parentUIDs":[54],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[],"EditorInfo":{"isRoot":false,"xPos":10050.3379,"yPos":-100.000305},"ID":56,"ParamActions":[],"TMPFontGUID":null,"Text":"Right. No pressure. Guess I better start searching!  ","parentUIDs":[55],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":58}],"EditorInfo":{"isRoot":false,"xPos":7767.662,"yPos":242.666122},"ID":57,"ParamActions":[],"TMPFontGUID":null,"Text":"Not to be rude but what''s the point? They''re just stories, right? Half of them aren''t even that pleasant. Am I really trying to save monsters and stuff?  ","parentUIDs":[46],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":59}],"EditorInfo":{"isRoot":false,"xPos":8017.667,"yPos":219.999435},"ID":58,"ParamActions":[],"TMPFontGUID":null,"Text":"I understand your hesitation. It''s not just about the stories themselves or each character, but what they represent. ","parentUIDs":[57],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":60}],"EditorInfo":{"isRoot":false,"xPos":8244.327,"yPos":215.999313},"ID":59,"ParamActions":[],"TMPFontGUID":null,"Text":"Each story holds a cultural significance. It''s a reflction of a people''s history, values, and their understandings of the world around them. Your world to be exact.  ","parentUIDs":[58],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":61}],"EditorInfo":{"isRoot":false,"xPos":8471.665,"yPos":204.666122},"ID":60,"ParamActions":[],"TMPFontGUID":null,"Text":"When you lose stories you lose perspective. You lose the ways in which humans communicate through symbology and narrative.  ","parentUIDs":[59],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":62}],"EditorInfo":{"isRoot":false,"xPos":8745.008,"yPos":194.666061},"ID":61,"ParamActions":[],"TMPFontGUID":null,"Text":"Storytelling, in all its many forms, has been apart of the human tradition since the first humans started communicating with one another. ","parentUIDs":[60],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableOptionConnection:#DialogueEditor","Conditions":[],"NodeUID":63},{"__type":"EditableOptionConnection:#DialogueEditor","Conditions":[],"NodeUID":64}],"EditorInfo":{"isRoot":false,"xPos":9039.015,"yPos":195.999435},"ID":62,"ParamActions":[],"TMPFontGUID":null,"Text":"I guess you could say storytelling is apart of humanity''s story, does that make sense? ","parentUIDs":[61],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[],"EditorInfo":{"isRoot":false,"xPos":9635.68,"yPos":335.332947},"ID":65,"ParamActions":[],"TMPFontGUID":null,"Text":"I see. Well let me know if you change your mind...","parentUIDs":[64],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":13}],"EditorInfo":{"isRoot":false,"xPos":-483.0061,"yPos":353.9997},"ID":66,"ParamActions":[],"TMPFontGUID":null,"Text":"Well hello there! Who might you be? ","parentUIDs":[0],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Stranger","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0}]}'
+  CurrentIDCounter: 70
+  json: '{"Options":[{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":20}],"EditorInfo":{"isRoot":false,"xPos":1752.64331,"yPos":-131.000427},"ID":18,"ParamActions":[],"TMPFontGUID":null,"Text":"Y-yeah","parentUIDs":[16],"SpeechUID":-1},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":22}],"EditorInfo":{"isRoot":false,"xPos":1779.3064,"yPos":15.6666107},"ID":19,"ParamActions":[],"TMPFontGUID":null,"Text":"No...","parentUIDs":[16],"SpeechUID":-1},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":47}],"EditorInfo":{"isRoot":false,"xPos":8361.97,"yPos":-199.000366},"ID":45,"ParamActions":[],"TMPFontGUID":null,"Text":"Okay I''ll help ","parentUIDs":[43],"SpeechUID":-1},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":57}],"EditorInfo":{"isRoot":false,"xPos":8364.636,"yPos":-31.0002441},"ID":46,"ParamActions":[],"TMPFontGUID":null,"Text":"Why should I care? ","parentUIDs":[43],"SpeechUID":-1},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":47}],"EditorInfo":{"isRoot":false,"xPos":10295.9873,"yPos":-196.333923},"ID":63,"ParamActions":[],"TMPFontGUID":null,"Text":"It does. ","parentUIDs":[62],"SpeechUID":-1},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":65}],"EditorInfo":{"isRoot":false,"xPos":10237.9863,"yPos":28.99968},"ID":64,"ParamActions":[],"TMPFontGUID":null,"Text":"I''m still not convinced...","parentUIDs":[62],"SpeechUID":-1},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":66}],"EditorInfo":{"isRoot":false,"xPos":216.667542,"yPos":-20.333313},"ID":67,"ParamActions":[],"TMPFontGUID":null,"Text":"Hello?","parentUIDs":[0],"SpeechUID":-1},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":69}],"EditorInfo":{"isRoot":false,"xPos":172.667542,"yPos":221.666672},"ID":68,"ParamActions":[],"TMPFontGUID":null,"Text":"Skip Dialogue","parentUIDs":[0],"SpeechUID":-1}],"Parameters":[],"SpeechNodes":[{"Connections":[{"__type":"EditableOptionConnection:#DialogueEditor","Conditions":[],"NodeUID":67},{"__type":"EditableOptionConnection:#DialogueEditor","Conditions":[],"NodeUID":68}],"EditorInfo":{"isRoot":true,"xPos":39.66754,"yPos":60.66667},"ID":0,"ParamActions":[],"TMPFontGUID":null,"Text":"Woa! You''re like an actual spider person!  ","parentUIDs":[],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":14}],"EditorInfo":{"isRoot":false,"xPos":703.334961,"yPos":40.6663666},"ID":13,"ParamActions":[],"TMPFontGUID":null,"Text":"Th-The li-librarian? ","parentUIDs":[66],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":15}],"EditorInfo":{"isRoot":false,"xPos":979.9971,"yPos":40.6661224},"ID":14,"ParamActions":[],"TMPFontGUID":null,"Text":"You don''t sound very sure.","parentUIDs":[13],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Stranger","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":16}],"EditorInfo":{"isRoot":false,"xPos":1275.31445,"yPos":-76.00012},"ID":15,"ParamActions":[],"TMPFontGUID":null,"Text":"I - I''m sorrry I - I''m not really used to going through portals and seeing spider people so - ","parentUIDs":[14],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableOptionConnection:#DialogueEditor","Conditions":[],"NodeUID":18},{"__type":"EditableOptionConnection:#DialogueEditor","Conditions":[],"NodeUID":19}],"EditorInfo":{"isRoot":false,"xPos":1520.64209,"yPos":-21.33374},"ID":16,"ParamActions":[],"TMPFontGUID":null,"Text":"Really? Are you afraid of spiders? ","parentUIDs":[15],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Stranger","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":21}],"EditorInfo":{"isRoot":false,"xPos":1986.62231,"yPos":-190.666992},"ID":20,"ParamActions":[],"TMPFontGUID":null,"Text":"I see. I''m sorry to have frightened you. ","parentUIDs":[18],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Stranger","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":23}],"EditorInfo":{"isRoot":false,"xPos":2230.60376,"yPos":-182.000366},"ID":21,"ParamActions":[],"TMPFontGUID":null,"Text":"Oh no it''s all good you um...You uhhh are what you are? Sorry. I''m still trying to figure out if I''m dreaming or not. ","parentUIDs":[20],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":26}],"EditorInfo":{"isRoot":false,"xPos":2049.28784,"yPos":78.66655},"ID":22,"ParamActions":[],"TMPFontGUID":null,"Text":"That''s good because I could use your help. ","parentUIDs":[19],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Stranger","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":24}],"EditorInfo":{"isRoot":false,"xPos":2466.60815,"yPos":-176.0003},"ID":23,"ParamActions":[],"TMPFontGUID":null,"Text":"I can promise you''re not dreaming. You must be the new librarian, yes? ","parentUIDs":[21],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Stranger","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":25}],"EditorInfo":{"isRoot":false,"xPos":2729.94751,"yPos":-176.666931},"ID":24,"ParamActions":[],"TMPFontGUID":null,"Text":"I am...","parentUIDs":[23],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":26}],"EditorInfo":{"isRoot":false,"xPos":3030.61353,"yPos":-172.667053},"ID":25,"ParamActions":[],"TMPFontGUID":null,"Text":"Good because I could use your help. ","parentUIDs":[24],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Stranger","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":27}],"EditorInfo":{"isRoot":false,"xPos":3285.28345,"yPos":-21.3338623},"ID":26,"ParamActions":[],"TMPFontGUID":null,"Text":"My help? Not to be rude but I don''t even know who you are!","parentUIDs":[22,25],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":28}],"EditorInfo":{"isRoot":false,"xPos":3581.94556,"yPos":-16.66687},"ID":27,"ParamActions":[],"TMPFontGUID":null,"Text":"How rude of me! I forgot to introduce myself! I am Anansi. The keeper of stories. ","parentUIDs":[26],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Stranger","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":29}],"EditorInfo":{"isRoot":false,"xPos":3883.28442,"yPos":-21.33374},"ID":28,"ParamActions":[],"TMPFontGUID":null,"Text":"The? Keeper? ","parentUIDs":[27],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":30}],"EditorInfo":{"isRoot":false,"xPos":4147.937,"yPos":-31.3336182},"ID":29,"ParamActions":[],"TMPFontGUID":null,"Text":"You could say I''m the first librarian in a sense. ","parentUIDs":[28],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":31}],"EditorInfo":{"isRoot":false,"xPos":4429.94531,"yPos":-16.666748},"ID":30,"ParamActions":[],"TMPFontGUID":null,"Text":"Uhhhh okay...so you''re like...immortal? ","parentUIDs":[29],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":32}],"EditorInfo":{"isRoot":false,"xPos":4690.61475,"yPos":-30.0004883},"ID":31,"ParamActions":[],"TMPFontGUID":null,"Text":"Yes. I am the one who brought stories to mankind many ages ago and I keep them alive - with help of course. ","parentUIDs":[30],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":33}],"EditorInfo":{"isRoot":false,"xPos":4942.60449,"yPos":-34.6669922},"ID":32,"ParamActions":[],"TMPFontGUID":null,"Text":"Wait wait wait! You mean to say that the stories are like...real? ","parentUIDs":[31],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":34}],"EditorInfo":{"isRoot":false,"xPos":5281.939,"yPos":-41.33362},"ID":33,"ParamActions":[],"TMPFontGUID":null,"Text":"All stories hold some truth ","parentUIDs":[32],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi ","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":35}],"EditorInfo":{"isRoot":false,"xPos":5533.9375,"yPos":-58.6669922},"ID":34,"ParamActions":[],"TMPFontGUID":null,"Text":"That''s a bit cryptic...so what do you need my help with? ","parentUIDs":[33],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":36}],"EditorInfo":{"isRoot":false,"xPos":5854.599,"yPos":-62.6672363},"ID":35,"ParamActions":[],"TMPFontGUID":null,"Text":"Unfortunately some pages have been lost. I''ve searched the library but I can''t seem to find them. I believe they''re in your world.  ","parentUIDs":[34],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":37}],"EditorInfo":{"isRoot":false,"xPos":6156.612,"yPos":-62.00055},"ID":36,"ParamActions":[],"TMPFontGUID":null,"Text":"Wait. My world? As in like, the real library? ","parentUIDs":[35],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":38}],"EditorInfo":{"isRoot":false,"xPos":6410.61426,"yPos":-128.667175},"ID":37,"ParamActions":[],"TMPFontGUID":null,"Text":"Exactly. This library here is more of a pocket dimension where myths are recorded. I can''t access the main world at the moment, which is why it''s incredible luck you showed up. ","parentUIDs":[36],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":39}],"EditorInfo":{"isRoot":false,"xPos":6679.94336,"yPos":-63.3338623},"ID":38,"ParamActions":[],"TMPFontGUID":null,"Text":"Okay...So these pages are apart of myths? How''d they get in my world?  ","parentUIDs":[37],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":40}],"EditorInfo":{"isRoot":false,"xPos":6950.6167,"yPos":-74.00049},"ID":39,"ParamActions":[],"TMPFontGUID":null,"Text":"Well that''s the tragic part. The less people care about stories, the more they fall apart. Pages lose their tether to this library and fall into your world where they''re discarded. ","parentUIDs":[38],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi ","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":41}],"EditorInfo":{"isRoot":false,"xPos":7182.614,"yPos":-68.00061},"ID":40,"ParamActions":[],"TMPFontGUID":null,"Text":"Wait so what happens if they get \"lost?\" What happens if you can''t put ''em back? ","parentUIDs":[39],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":42}],"EditorInfo":{"isRoot":false,"xPos":7457.94971,"yPos":-75.33374},"ID":41,"ParamActions":[],"TMPFontGUID":null,"Text":"The myth becomes lost forever. The memory of it fades from humanity along with every cultural tie to it. Like it never existed in the first place.  ","parentUIDs":[40],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi ","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":43}],"EditorInfo":{"isRoot":false,"xPos":7765.293,"yPos":-87.33359},"ID":42,"ParamActions":[],"TMPFontGUID":null,"Text":"Wait so if the myth is gone does that mean all the mythical creatures go too? ","parentUIDs":[41],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableOptionConnection:#DialogueEditor","Conditions":[],"NodeUID":45},{"__type":"EditableOptionConnection:#DialogueEditor","Conditions":[],"NodeUID":46}],"EditorInfo":{"isRoot":false,"xPos":8077.298,"yPos":-120.000488},"ID":43,"ParamActions":[],"TMPFontGUID":null,"Text":"Exactly. You catch on quickly. The less people care about stories in your world, the more our world suffers. ","parentUIDs":[42],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":48}],"EditorInfo":{"isRoot":false,"xPos":8632.626,"yPos":-226.0003},"ID":47,"ParamActions":[],"TMPFontGUID":null,"Text":"What do I need to do?","parentUIDs":[45,63],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":49}],"EditorInfo":{"isRoot":false,"xPos":8929.967,"yPos":-295.3338},"ID":48,"ParamActions":[],"TMPFontGUID":null,"Text":"Check your library and search around for the missing pages. Then place them in the proper stories. Some stories are missing entire pages, while others are only missing pieces. Bring them back here and we can repair each story. ","parentUIDs":[47],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":50}],"EditorInfo":{"isRoot":false,"xPos":9184.636,"yPos":-255.33374},"ID":49,"ParamActions":[],"TMPFontGUID":null,"Text":"So find page, put it in the book, stories fixed? Sounds easy enough. ","parentUIDs":[48],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":51}],"EditorInfo":{"isRoot":false,"xPos":9454.64551,"yPos":-326.0005},"ID":50,"ParamActions":[],"TMPFontGUID":null,"Text":"Be careful little librarian. This library is old and full of secrets both from your world and mine. You never know what other forces are at play. ","parentUIDs":[49],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":52}],"EditorInfo":{"isRoot":false,"xPos":9677.317,"yPos":-336.6671},"ID":51,"ParamActions":[],"TMPFontGUID":null,"Text":"Uhhhhhh okay...I''ll keep that in mind...","parentUIDs":[50],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":53}],"EditorInfo":{"isRoot":false,"xPos":9898.654,"yPos":-334.0005},"ID":52,"ParamActions":[],"TMPFontGUID":null,"Text":"Are you gonna elaborate on these dark forces or am I just gonna have to guess? ","parentUIDs":[51],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":54}],"EditorInfo":{"isRoot":false,"xPos":10180.6582,"yPos":-358.0005},"ID":53,"ParamActions":[],"TMPFontGUID":null,"Text":"I have full faith you''ll figure it out on your own. ","parentUIDs":[52],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":55}],"EditorInfo":{"isRoot":false,"xPos":10415.9912,"yPos":-350.667236},"ID":54,"ParamActions":[],"TMPFontGUID":null,"Text":"So we''re being crptic. Thanks. ","parentUIDs":[53],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":56}],"EditorInfo":{"isRoot":false,"xPos":10650.6514,"yPos":-368.667175},"ID":55,"ParamActions":[],"TMPFontGUID":null,"Text":"Good luck little librarian. The fate of these stories, and the stability of our world, rest on your shoulders. ","parentUIDs":[54],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[],"EditorInfo":{"isRoot":false,"xPos":10963.99,"yPos":-388.000549},"ID":56,"ParamActions":[],"TMPFontGUID":null,"Text":"Right. No pressure. Guess I better start searching!  ","parentUIDs":[55],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":58}],"EditorInfo":{"isRoot":false,"xPos":8681.295,"yPos":-45.3338623},"ID":57,"ParamActions":[],"TMPFontGUID":null,"Text":"Not to be rude but what''s the point? They''re just stories, right? Half of them aren''t even that pleasant. Am I really trying to save monsters and stuff?  ","parentUIDs":[46],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":59}],"EditorInfo":{"isRoot":false,"xPos":8931.301,"yPos":-68.00061},"ID":58,"ParamActions":[],"TMPFontGUID":null,"Text":"I understand your hesitation. It''s not just about the stories themselves or each character, but what they represent. ","parentUIDs":[57],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":60}],"EditorInfo":{"isRoot":false,"xPos":9157.967,"yPos":-72.00073},"ID":59,"ParamActions":[],"TMPFontGUID":null,"Text":"Each story holds a cultural significance. It''s a reflction of a people''s history, values, and their understandings of the world around them. Your world to be exact.  ","parentUIDs":[58],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":61}],"EditorInfo":{"isRoot":false,"xPos":9385.308,"yPos":-83.33386},"ID":60,"ParamActions":[],"TMPFontGUID":null,"Text":"When you lose stories you lose perspective. You lose the ways in which humans communicate through symbology and narrative.  ","parentUIDs":[59],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":62}],"EditorInfo":{"isRoot":false,"xPos":9658.653,"yPos":-93.3340149},"ID":61,"ParamActions":[],"TMPFontGUID":null,"Text":"Storytelling, in all its many forms, has been apart of the human tradition since the first humans started communicating with one another. ","parentUIDs":[60],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableOptionConnection:#DialogueEditor","Conditions":[],"NodeUID":63},{"__type":"EditableOptionConnection:#DialogueEditor","Conditions":[],"NodeUID":64}],"EditorInfo":{"isRoot":false,"xPos":9952.66,"yPos":-92.00064},"ID":62,"ParamActions":[],"TMPFontGUID":null,"Text":"I guess you could say storytelling is apart of humanity''s story, does that make sense? ","parentUIDs":[61],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[],"EditorInfo":{"isRoot":false,"xPos":10549.3291,"yPos":47.99962},"ID":65,"ParamActions":[],"TMPFontGUID":null,"Text":"I see. Well let me know if you change your mind...","parentUIDs":[64],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Anansi","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[{"__type":"EditableSpeechConnection:#DialogueEditor","Conditions":[],"NodeUID":13}],"EditorInfo":{"isRoot":false,"xPos":430.6589,"yPos":65.99962},"ID":66,"ParamActions":[],"TMPFontGUID":null,"Text":"Well hello there! Who might you be? ","parentUIDs":[67],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Stranger","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0},{"Connections":[],"EditorInfo":{"isRoot":false,"xPos":428.0012,"yPos":251.333237},"ID":69,"ParamActions":[],"TMPFontGUID":null,"Text":"Let''s find those pages! ","parentUIDs":[68],"AdvanceDialogueAutomatically":false,"AudioGUID":null,"AutoAdvanceShouldDisplayOption":false,"IconGUID":null,"Name":"Librarian","OptionUIDs":null,"SpeechUID":0,"TimeUntilAdvance":0,"Volume":0}]}'
   saveVersion: 110
   DefaultName: 
   DefaultSprite: {fileID: 21300000, guid: 4668e563eb82e3548bacf1825273ef9f, type: 3}
@@ -34695,11 +34956,98 @@ MonoBehaviour:
   - {fileID: 406114544}
   - {fileID: 406114543}
   - {fileID: 406114596}
+  - {fileID: 406114599}
+  - {fileID: 406114598}
+  - {fileID: 406114597}
   ContinueFont: {fileID: 11400000, guid: 6b268bb7c5af4fe4396d72a7575a35b8, type: 2}
   EndConversationFont: {fileID: 11400000, guid: 6b268bb7c5af4fe4396d72a7575a35b8, type: 2}
   Event:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 328841474}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+      - m_Target: {fileID: 856084608}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1524356825}
+        m_TargetAssemblyTypeName: UnityEngine.CharacterController, UnityEngine
+        m_MethodName: set_enabled
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+      - m_Target: {fileID: 1524356824}
+        m_TargetAssemblyTypeName: EasyPeasyFirstPersonController.FirstPersonController, Assembly-CSharp
+        m_MethodName: set_enabled
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+      - m_Target: {fileID: 882412563}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+      - m_Target: {fileID: 523007688}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1671125758}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
 --- !u!1001 &1589335801
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -37435,9 +37783,211 @@ MonoBehaviour:
   outlineMode: 0
   outlineColor: {r: 1, g: 1, b: 1, a: 1}
   outlineWidth: 2
-  precomputeOutline: 0
-  bakeKeys: []
-  bakeValues: []
+  precomputeOutline: 1
+  bakeKeys:
+  - {fileID: -77423461696030801, guid: f7d95534373902949a4ee2dbc2b2e508, type: 3}
+  bakeValues:
+  - data:
+    - {x: 0.5773504, y: -0.5773502, z: -0.57735026}
+    - {x: 0.5773503, y: 0.57735026, z: -0.5773502}
+    - {x: -0.57744837, y: 0.5774486, z: -0.5771538}
+    - {x: -0.5774484, y: -0.57744855, z: -0.57715386}
+    - {x: -0.5773503, y: -0.5773501, z: -0.5773505}
+    - {x: 0.5772068, y: -0.57720685, z: -0.577637}
+    - {x: 0.57720673, y: 0.5772068, z: -0.57763714}
+    - {x: -0.57735014, y: 0.57735056, z: -0.57735014}
+    - {x: 0.5773476, y: -0.57735157, z: 0.57735175}
+    - {x: 0.8944273, y: -0.44721344, z: 0.000000032711885}
+    - {x: -0.70172346, y: -0.7089164, z: -0.07086423}
+    - {x: -0.000056844678, y: -0.7071067, z: 0.70710677}
+    - {x: -0.000056844678, y: -0.7071067, z: 0.70710677}
+    - {x: -0.70172346, y: -0.7089164, z: -0.07086423}
+    - {x: -0.67157143, y: -0.70710695, z: -0.2213405}
+    - {x: -0.00013548722, y: -0.7071067, z: 0.70710677}
+    - {x: -0.5948766, y: -0.7071068, z: -0.3822589}
+    - {x: -0.00016571343, y: -0.7071067, z: 0.70710677}
+    - {x: -0.49977744, y: -0.70710677, z: -0.50022256}
+    - {x: -0.00016325395, y: -0.70710677, z: 0.70710677}
+    - {x: -0.4159599, y: -0.7071067, z: -0.57181937}
+    - {x: -0.00015754, y: -0.70710677, z: 0.70710677}
+    - {x: -0.3213001, y: -0.70710677, z: -0.6298938}
+    - {x: -0.00015684411, y: -0.7071067, z: 0.7071068}
+    - {x: -0.21862273, y: -0.7065999, z: -0.67299384}
+    - {x: -0.00030629124, y: -0.70773935, z: 0.7064736}
+    - {x: -0.11082566, y: -0.7057734, z: -0.6997154}
+    - {x: -0.0003652745, y: -0.70844287, z: 0.705768}
+    - {x: -0.00029994026, y: -0.7064013, z: -0.70781153}
+    - {x: -0.00021430981, y: -0.707811, z: 0.70640177}
+    - {x: 0.110609, y: -0.70710665, z: -0.69840235}
+    - {x: -0.0001563171, y: -0.7071068, z: 0.7071067}
+    - {x: 0.21920373, y: -0.7071067, z: -0.67227215}
+    - {x: -0.00015777822, y: -0.7071068, z: 0.7071067}
+    - {x: 0.31994557, y: -0.70710677, z: -0.6305829}
+    - {x: -0.00015691611, y: -0.70710677, z: 0.70710677}
+    - {x: 0.41354457, y: -0.7071069, z: -0.57356846}
+    - {x: -0.00015605745, y: -0.7071067, z: 0.7071068}
+    - {x: 0.49760485, y: -0.70710677, z: -0.50238365}
+    - {x: -0.00015642826, y: -0.7071067, z: 0.7071069}
+    - {x: 0.6054326, y: -0.7071068, z: -0.36530983}
+    - {x: -0.0001803571, y: -0.7071067, z: 0.7071069}
+    - {x: 0.67401356, y: -0.7071068, z: -0.21378885}
+    - {x: -0.00014655071, y: -0.7071067, z: 0.7071069}
+    - {x: 0.6993474, y: -0.7096784, z: -0.08526292}
+    - {x: -0.000047000725, y: -0.7071067, z: 0.7071069}
+    - {x: -0.70172346, y: -0.7089164, z: -0.07086423}
+    - {x: -0.7017234, y: 0.7089165, z: -0.07086419}
+    - {x: -0.6715717, y: 0.70710677, z: -0.22134031}
+    - {x: -0.67157143, y: -0.70710695, z: -0.2213405}
+    - {x: -0.5948764, y: 0.7071071, z: -0.3822586}
+    - {x: -0.5948766, y: -0.7071068, z: -0.3822589}
+    - {x: -0.49977714, y: 0.7071072, z: -0.50022227}
+    - {x: -0.49977744, y: -0.70710677, z: -0.50022256}
+    - {x: -0.4159596, y: 0.7071071, z: -0.5718191}
+    - {x: -0.4159599, y: -0.7071067, z: -0.57181937}
+    - {x: -0.3212995, y: 0.70710707, z: -0.6298938}
+    - {x: -0.3213001, y: -0.70710677, z: -0.6298938}
+    - {x: -0.21856347, y: 0.70710707, z: -0.67248017}
+    - {x: -0.21862273, y: -0.7065999, z: -0.67299384}
+    - {x: -0.110816404, y: 0.7071074, z: -0.6983687}
+    - {x: -0.11082566, y: -0.7057734, z: -0.6997154}
+    - {x: -0.00034173316, y: 0.7071071, z: -0.7071063}
+    - {x: -0.00029994026, y: -0.7064013, z: -0.70781153}
+    - {x: 0.11060745, y: 0.7071073, z: -0.69840187}
+    - {x: 0.110609, y: -0.70710665, z: -0.69840235}
+    - {x: 0.21920285, y: 0.7071078, z: -0.6722713}
+    - {x: 0.21920373, y: -0.7071067, z: -0.67227215}
+    - {x: 0.31994617, y: 0.7071073, z: -0.630582}
+    - {x: 0.31994557, y: -0.70710677, z: -0.6305829}
+    - {x: 0.41354483, y: 0.7071071, z: -0.5735679}
+    - {x: 0.41354457, y: -0.7071069, z: -0.57356846}
+    - {x: 0.4976047, y: 0.70710707, z: -0.50238335}
+    - {x: 0.49760485, y: -0.70710677, z: -0.50238365}
+    - {x: 0.6054326, y: 0.7071069, z: -0.36530966}
+    - {x: 0.6054326, y: -0.7071068, z: -0.36530983}
+    - {x: 0.6740137, y: 0.7071067, z: -0.21378869}
+    - {x: 0.67401356, y: -0.7071068, z: -0.21378885}
+    - {x: 0.69934744, y: 0.7096784, z: -0.08526288}
+    - {x: 0.6993474, y: -0.7096784, z: -0.08526292}
+    - {x: 0.8944272, y: 0.4472137, z: 0.000000049708206}
+    - {x: 0.5773474, y: 0.57735175, z: 0.5773517}
+    - {x: -0.000057094654, y: 0.70710665, z: 0.7071068}
+    - {x: -0.7017234, y: 0.7089165, z: -0.07086419}
+    - {x: -0.7017234, y: 0.7089165, z: -0.07086419}
+    - {x: -0.000057094654, y: 0.70710665, z: 0.7071068}
+    - {x: -0.00013565007, y: 0.7071067, z: 0.7071069}
+    - {x: -0.6715717, y: 0.70710677, z: -0.22134031}
+    - {x: -0.00016524596, y: 0.7071066, z: 0.707107}
+    - {x: -0.5948764, y: 0.7071071, z: -0.3822586}
+    - {x: -0.00016283659, y: 0.70710653, z: 0.707107}
+    - {x: -0.49977714, y: 0.7071072, z: -0.50022227}
+    - {x: -0.00015675309, y: 0.7071065, z: 0.70710707}
+    - {x: -0.4159596, y: 0.7071071, z: -0.5718191}
+    - {x: -0.00015640818, y: 0.7071066, z: 0.70710695}
+    - {x: -0.3212995, y: 0.70710707, z: -0.6298938}
+    - {x: -0.00015380829, y: 0.7071068, z: 0.7071067}
+    - {x: -0.21856347, y: 0.70710707, z: -0.67248017}
+    - {x: -0.00015692733, y: 0.70710707, z: 0.70710653}
+    - {x: -0.110816404, y: 0.7071074, z: -0.6983687}
+    - {x: -0.00015896738, y: 0.7071069, z: 0.7071067}
+    - {x: -0.00034173316, y: 0.7071071, z: -0.7071063}
+    - {x: -0.00015781423, y: 0.70710635, z: 0.7071072}
+    - {x: 0.11060745, y: 0.7071073, z: -0.69840187}
+    - {x: -0.00015923724, y: 0.707106, z: 0.7071076}
+    - {x: 0.21920285, y: 0.7071078, z: -0.6722713}
+    - {x: -0.00015660124, y: 0.707106, z: 0.70710754}
+    - {x: 0.31994617, y: 0.7071073, z: -0.630582}
+    - {x: -0.00015582202, y: 0.7071063, z: 0.7071072}
+    - {x: 0.41354483, y: 0.7071071, z: -0.5735679}
+    - {x: -0.0001566991, y: 0.7071065, z: 0.70710707}
+    - {x: 0.4976047, y: 0.70710707, z: -0.50238335}
+    - {x: -0.00018056371, y: 0.7071066, z: 0.707107}
+    - {x: 0.6054326, y: 0.7071069, z: -0.36530966}
+    - {x: -0.0001464054, y: 0.7071067, z: 0.7071069}
+    - {x: 0.6740137, y: 0.7071067, z: -0.21378869}
+    - {x: -0.000046914185, y: 0.70710665, z: 0.7071068}
+    - {x: 0.69934744, y: 0.7096784, z: -0.08526288}
+    - {x: 0.5773476, y: -0.57735157, z: 0.57735175}
+    - {x: -0.000056844678, y: -0.7071067, z: 0.70710677}
+    - {x: -0.000057094654, y: 0.70710665, z: 0.7071068}
+    - {x: 0.5773474, y: 0.57735175, z: 0.5773517}
+    - {x: -0.000057094654, y: 0.70710665, z: 0.7071068}
+    - {x: -0.000056844678, y: -0.7071067, z: 0.70710677}
+    - {x: -0.00013548722, y: -0.7071067, z: 0.70710677}
+    - {x: -0.00013565007, y: 0.7071067, z: 0.7071069}
+    - {x: -0.00016571343, y: -0.7071067, z: 0.70710677}
+    - {x: -0.00016524596, y: 0.7071066, z: 0.707107}
+    - {x: -0.00016325395, y: -0.70710677, z: 0.70710677}
+    - {x: -0.00016283659, y: 0.70710653, z: 0.707107}
+    - {x: -0.00015754, y: -0.70710677, z: 0.70710677}
+    - {x: -0.00015675309, y: 0.7071065, z: 0.70710707}
+    - {x: -0.00015684411, y: -0.7071067, z: 0.7071068}
+    - {x: -0.00015640818, y: 0.7071066, z: 0.70710695}
+    - {x: -0.00030629124, y: -0.70773935, z: 0.7064736}
+    - {x: -0.00015380829, y: 0.7071068, z: 0.7071067}
+    - {x: -0.0003652745, y: -0.70844287, z: 0.705768}
+    - {x: -0.00015692733, y: 0.70710707, z: 0.70710653}
+    - {x: -0.00021430981, y: -0.707811, z: 0.70640177}
+    - {x: -0.00015896738, y: 0.7071069, z: 0.7071067}
+    - {x: -0.0001563171, y: -0.7071068, z: 0.7071067}
+    - {x: -0.00015781423, y: 0.70710635, z: 0.7071072}
+    - {x: -0.00015777822, y: -0.7071068, z: 0.7071067}
+    - {x: -0.00015923724, y: 0.707106, z: 0.7071076}
+    - {x: -0.00015691611, y: -0.70710677, z: 0.70710677}
+    - {x: -0.00015660124, y: 0.707106, z: 0.70710754}
+    - {x: -0.00015605745, y: -0.7071067, z: 0.7071068}
+    - {x: -0.00015582202, y: 0.7071063, z: 0.7071072}
+    - {x: -0.00015642826, y: -0.7071067, z: 0.7071069}
+    - {x: -0.0001566991, y: 0.7071065, z: 0.70710707}
+    - {x: -0.0001803571, y: -0.7071067, z: 0.7071069}
+    - {x: -0.00018056371, y: 0.7071066, z: 0.707107}
+    - {x: -0.00014655071, y: -0.7071067, z: 0.7071069}
+    - {x: -0.0001464054, y: 0.7071067, z: 0.7071069}
+    - {x: -0.000047000725, y: -0.7071067, z: 0.7071069}
+    - {x: -0.000046914185, y: 0.70710665, z: 0.7071068}
+    - {x: 0.5773474, y: 0.57735175, z: 0.5773517}
+    - {x: 0.8944272, y: 0.4472137, z: 0.000000049708206}
+    - {x: 0.8944273, y: -0.44721344, z: 0.000000032711885}
+    - {x: 0.5773476, y: -0.57735157, z: 0.57735175}
+    - {x: -0.7017234, y: 0.7089165, z: -0.07086419}
+    - {x: -0.70172346, y: -0.7089164, z: -0.07086423}
+    - {x: -0.5774484, y: -0.57744855, z: -0.57715386}
+    - {x: -0.57744837, y: 0.5774486, z: -0.5771538}
+    - {x: 0.6993474, y: -0.7096784, z: -0.08526292}
+    - {x: 0.69934744, y: 0.7096784, z: -0.08526288}
+    - {x: 0.57720673, y: 0.5772068, z: -0.57763714}
+    - {x: 0.5772068, y: -0.57720685, z: -0.577637}
+    - {x: -0.57735306, y: -0.57734853, z: 0.5773492}
+    - {x: -0.8944275, y: -0.44721293, z: 0.000000055363532}
+    - {x: -0.894427, y: 0.44721404, z: 0.00000008309353}
+    - {x: -0.57735276, y: 0.57734925, z: 0.5773488}
+    - {x: -0.8944275, y: -0.44721293, z: 0.000000055363532}
+    - {x: -0.57735306, y: -0.57734853, z: 0.5773492}
+    - {x: -0.000047000725, y: -0.7071067, z: 0.7071069}
+    - {x: 0.6993474, y: -0.7096784, z: -0.08526292}
+    - {x: -0.57735276, y: 0.57734925, z: 0.5773488}
+    - {x: -0.894427, y: 0.44721404, z: 0.00000008309353}
+    - {x: 0.69934744, y: 0.7096784, z: -0.08526288}
+    - {x: -0.000046914185, y: 0.70710665, z: 0.7071068}
+    - {x: -0.57735306, y: -0.57734853, z: 0.5773492}
+    - {x: -0.57735276, y: 0.57734925, z: 0.5773488}
+    - {x: -0.000046914185, y: 0.70710665, z: 0.7071068}
+    - {x: -0.000047000725, y: -0.7071067, z: 0.7071069}
+    - {x: -0.5773503, y: -0.5773501, z: -0.5773505}
+    - {x: -0.57735014, y: 0.57735056, z: -0.57735014}
+    - {x: -0.894427, y: 0.44721404, z: 0.00000008309353}
+    - {x: -0.8944275, y: -0.44721293, z: 0.000000055363532}
+    - {x: 0.5773503, y: 0.57735026, z: -0.5773502}
+    - {x: 0.5773504, y: -0.5773502, z: -0.57735026}
+    - {x: 0.8944273, y: -0.44721344, z: 0.000000032711885}
+    - {x: 0.8944272, y: 0.4472137, z: 0.000000049708206}
+    - {x: 0.5772068, y: -0.57720685, z: -0.577637}
+    - {x: -0.5773503, y: -0.5773501, z: -0.5773505}
+    - {x: -0.57735014, y: 0.57735056, z: -0.57735014}
+    - {x: 0.57720673, y: 0.5772068, z: -0.57763714}
+    - {x: -0.57744837, y: 0.5774486, z: -0.5771538}
+    - {x: 0.5773503, y: 0.57735026, z: -0.5773502}
+    - {x: 0.5773504, y: -0.5773502, z: -0.57735026}
+    - {x: -0.5774484, y: -0.57744855, z: -0.57715386}
 --- !u!114 &1671125764
 MonoBehaviour:
   m_ObjectHideFlags: 0

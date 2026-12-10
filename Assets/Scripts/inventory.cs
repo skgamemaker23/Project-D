@@ -15,7 +15,7 @@ public class inventory : MonoBehaviour
     public GameObject page3;
 
     //DIALOGUE GO BACK TO ANANSI/PAGES FOUND
-    public NPCConversation conversation;
+    public NPCConversation threepagesfound;
 
     //PAGE COLLECTION
     public static bool page1Collected = false;
@@ -45,6 +45,8 @@ public class inventory : MonoBehaviour
             ToggleInventory();
         }
         ShowPage();
+        PagesFound();
+        
     }
     void ToggleInventory()
     {
@@ -95,7 +97,10 @@ public class inventory : MonoBehaviour
         }
         if (pagesFound)
         {
-            ConversationManager.Instance.StartConversation(conversation);
+            ConversationManager.Instance.StartConversation(threepagesfound);
+            pagesFound = false; // Reset pagesFound to prevent repeated conversation triggers
         }
+
     }
-}
+    
+    }
