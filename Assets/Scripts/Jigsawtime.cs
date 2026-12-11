@@ -6,11 +6,9 @@ using UnityEngine;
 public class PuzzleTime : MonoBehaviour
 {
     //disable player movement when puzzle is active
-    public GameObject Player;
     //transition effect for puzzle pop up/frame 
     public TransitionEffect transition;
-    //tell player what to do with the puzzle 
-    public NPCConversation howtopuzzle;
+    
     //ENDING DIALOGUE 
     public NPCConversation endingdialogue;
     //puzzles 
@@ -26,19 +24,19 @@ public class PuzzleTime : MonoBehaviour
     public int birdpiecesplaced = 0;
     public int rockpiecesplaced = 0;
 
-    public void TransitionPuzzles1()
+    public void Start()
     {
-        //go to secret room 
-        SceneTransitioner.Instance.PlayTransition(ActivateJigsaw1, transition);
-        ConversationManager.Instance.StartConversation(howtopuzzle);
-        //disable player movement when puzzle is active
-        Player.GetComponent<CharacterController>().enabled = false;
-        Player.GetComponent<FirstPersonController>().enabled = false;
-        //unlock mouse for puzzle 
+        wellpiecesplaced = 0;
+        birdpiecesplaced = 0;
+        rockpiecesplaced = 0;
+        wellpuzzlecomplete = false;
+        birdpuzzlecomplete = false;
+        rockpuzzlecomplete = false;
+        //unlock cursor
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
-
     }
+    
     public void TransitionPuzzles2()
     {
         //go to secret room 
@@ -49,12 +47,7 @@ public class PuzzleTime : MonoBehaviour
         //go to secret room 
         SceneTransitioner.Instance.PlayTransition(ActivateJigsaw3, transition);
     }
-    public void ActivateJigsaw1()
-    {
-        wellpuzzle.SetActive(true);
-        birdpuzzle.SetActive(false);
-        rockpuzzle.SetActive(false);
-    }
+    
     public void ActivateJigsaw2() 
     {
         birdpuzzle.SetActive(true);

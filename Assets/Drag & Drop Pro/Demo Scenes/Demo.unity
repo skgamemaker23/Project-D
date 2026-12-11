@@ -817,10 +817,9 @@ MonoBehaviour:
   SwitchObjects: 0
   MoveSmoothly: 0
   MovementSpeed: 1
-  FilterPanels: 0
+  FilterPanels: 1
   AllowedPanels:
-  - Panel1
-  - 
+  - panel1
   OnBeginDragging:
     m_PersistentCalls:
       m_Calls: []

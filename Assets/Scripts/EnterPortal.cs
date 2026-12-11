@@ -2,17 +2,26 @@ using DialogueEditor;
 using PixeLadder.EasyTransition;
 using UnityEngine;
 
+
 public class EnterPortal : MonoBehaviour
 {
     public TransitionEffect transition;
-    public NPCConversation conversation;
+    public NPCConversation secretroomopening;
     public AudioSource music1;
     public AudioSource music2;
     public AudioSource secret;
 
+    public bool firsttime = true;
+
+
     public void SecretRoom()
     {
         //go to secret room 
+        if (firsttime)
+        {
+            ConversationManager.Instance.StartConversation(secretroomopening);
+            firsttime = false;
+        }
         SceneTransitioner.Instance.PlayTransition(MovePlayerSecretRoom, transition);
         music1.volume = 0.0f;
         music2.volume = 0.0f;
@@ -39,9 +48,5 @@ public class EnterPortal : MonoBehaviour
         GameObject player = GameObject.FindGameObjectWithTag("Player");
         player.transform.position = new Vector3(-7, 0, 4);
     }
-    public void SecretetRoom1st()
-    {
-        SceneTransitioner.Instance.PlayTransition(MovePlayerSecretRoom, transition);
-        ConversationManager.Instance.StartConversation(conversation);
-    }
+    
 }

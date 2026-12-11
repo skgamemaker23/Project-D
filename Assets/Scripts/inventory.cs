@@ -10,31 +10,40 @@ public class inventory : MonoBehaviour
     public GameObject inventoryUI;
     public GameObject player;
     private bool InventoryOpen = false;
-    public GameObject page1; 
+    public GameObject page1;
     public GameObject page2;
     public GameObject page3;
 
-    //DIALOGUE GO BACK TO ANANSI/PAGES FOUND
-    public NPCConversation threepagesfound;
-
+    //DIALOGUE - Found Page 
+    public NPCConversation foundapage;
+    //DIALOGUE - All pages found 
+    public NPCConversation allpagesfound;
     //PAGE COLLECTION
     public static bool page1Collected = false;
     public static bool page2Collected = false;
     public static bool page3Collected = false;
     public static bool pagesFound = false;
 
-
+    public void Start()
+    {
+        inventoryUI.SetActive(false);
+        page1.SetActive(false);
+        page2.SetActive(false);
+        page3.SetActive(false);
+    }   
     public void ShowPage()
     {
         if (page1Collected)
         {
             page1.SetActive(true);
         }
-       
-        if(page2Collected){
+
+        if (page2Collected)
+        {
             page2.SetActive(true);
         }
-        if(page3Collected){
+        if (page3Collected)
+        {
             page3.SetActive(true);
         }
     }
@@ -45,8 +54,8 @@ public class inventory : MonoBehaviour
             ToggleInventory();
         }
         ShowPage();
-        PagesFound();
-        
+
+
     }
     void ToggleInventory()
     {
@@ -60,13 +69,17 @@ public class inventory : MonoBehaviour
         CharacterController controller = player.GetComponent<CharacterController>();
         FirstPersonController easyController = player.GetComponent<FirstPersonController>();
 
-        
-        controller.enabled = !InventoryOpen; // Disable player movement when inventory is open
-        controller.enabled = InventoryOpen; // Enable player movement when inventory is closed
-        
-        easyController.enabled = !InventoryOpen; // Disable easy controller when inventory is open
-        easyController.enabled = InventoryOpen; // Enable easy controller when inventory is closed  
-        
+        if(InventoryOpen)
+        {
+            controller.enabled = false; // Disable player movement when inventory is open
+            easyController.enabled = false; // Disable easy controller when inventory is open
+        }
+        else
+        {
+            controller.enabled = true; // Enable player movement when inventory is closed
+            easyController.enabled = true; // Enable easy controller when inventory is closed
+        }
+
         Time.timeScale = InventoryOpen ? 0f : 1f; // Pause the game when inventory is open
 
     }
@@ -76,7 +89,7 @@ public class inventory : MonoBehaviour
         // Mark the corresponding page as collected based on the page number
         switch (pageNumber)
         {
-            case 1: 
+            case 1:
                 page1Collected = true;
                 break;
             case 2:
@@ -85,22 +98,28 @@ public class inventory : MonoBehaviour
             case 3:
                 page3Collected = true;
                 break;
-            
+
         }
+
     }
 
-    public void PagesFound()
+    public void CheckPagesForDialogue()
     {
-        if(page1Collected && page2Collected && page3Collected)
+        if (page1Collected && page2Collected && page3Collected)
         {
             pagesFound = true;
+            // Trigger the dialogue for all pages found
+            ConversationManager.Instance.StartConversation(allpagesfound);
         }
-        if (pagesFound)
+        else
         {
-            ConversationManager.Instance.StartConversation(threepagesfound);
-            pagesFound = false; // Reset pagesFound to prevent repeated conversation triggers
+            // Trigger the dialogue for found a page
+            ConversationManager.Instance.StartConversation(foundapage);
         }
 
+
+
+
+
     }
-    
-    }
+}
