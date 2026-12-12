@@ -7,10 +7,8 @@ public class EnterPortal : MonoBehaviour
 {
     public TransitionEffect transition;
     public NPCConversation secretroomopening;
-    public AudioSource music1;
-    public AudioSource music2;
-    public AudioSource secret;
-
+    
+   
     public bool firsttime = true;
 
 
@@ -19,22 +17,24 @@ public class EnterPortal : MonoBehaviour
         //go to secret room 
         if (firsttime)
         {
+            
+            SceneTransitioner.Instance.PlayTransition(MovePlayerSecretRoom, transition);
             ConversationManager.Instance.StartConversation(secretroomopening);
             firsttime = false;
-        }
-        SceneTransitioner.Instance.PlayTransition(MovePlayerSecretRoom, transition);
-        music1.volume = 0.0f;
-        music2.volume = 0.0f;
-        secret.volume = 1.0f;
 
+        }
+        else
+        {
+            SceneTransitioner.Instance.PlayTransition(MovePlayerSecretRoom, transition);
+        }
+        
     }
     public void MainRoom()
     {
         //go back to main room 
         SceneTransitioner.Instance.PlayTransition(MovePlayerMainRoom, transition);
-        music1.volume = 1.0f;
-        music2.volume = 1.0f;
-        secret.volume = 0.0f;
+        
+        
     }
     public void MovePlayerSecretRoom()
     {

@@ -10,7 +10,9 @@ public class OpenPortal : MonoBehaviour
     private float openDuration = 6f;
 
     private Vector3 targetPosition;
-   
+
+    public AudioSource portalSound;
+
 
     private void Start()
     {
@@ -27,6 +29,7 @@ public class OpenPortal : MonoBehaviour
     {
         if (open)
         {
+            portalSound.Play();
             timer += Time.deltaTime;
 
             transform.position = Vector3.MoveTowards(
