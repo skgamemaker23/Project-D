@@ -50,9 +50,7 @@ public class PuzzleTime : MonoBehaviour
     public int birdpiecesplaced = 0;
     public int rockpiecesplaced = 0;
 
-    [Header("Puzzle Space")]
-    //whitesquare/puzzle space 
-    public GameObject puzzlespace;
+    
 
     public void Start()
     {
@@ -85,7 +83,6 @@ public class PuzzleTime : MonoBehaviour
     IEnumerator WaitForPage1()
     {
         
-        puzzlespace.SetActive(false);
         yield return new WaitForSecondsRealtime(1f);
         TransitionPage1();
     }
